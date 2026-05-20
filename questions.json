@@ -1,0 +1,4603 @@
+[
+    {
+        "id": 31,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Unités de mesure",
+        "enonce": "Quel préfixe faut-il utiliser pour transformer 3 litres en 3000 litres ?",
+        "options": [
+            "milli",
+            "centi",
+            "kilo",
+            "déca"
+        ],
+        "reponse_correcte": "kilo",
+        "explication": "1 kilolitre = 1000 litres. Donc 3 kilolitres = 3000 litres."
+    },
+    {
+        "id": 32,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Proportionnalité",
+        "enonce": "Pour 4 personnes, il faut 100 g de poudre d’amandes. Combien faut-il pour 12 personnes ?",
+        "options": [
+            "150 g",
+            "200 g",
+            "300 g",
+            "400 g"
+        ],
+        "reponse_correcte": "300 g",
+        "explication": "12 personnes représentent 3 fois 4 personnes, donc 100 × 3 = 300 g."
+    },
+    {
+        "id": 33,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Heures",
+        "enonce": "Le piéton quitte la Grand-Place à 17h55 et arrive après 10 minutes de marche. À quelle heure arrive-t-il ?",
+        "options": [
+            "18h00",
+            "18h05",
+            "18h10",
+            "18h15"
+        ],
+        "reponse_correcte": "18h05",
+        "explication": "17h55 + 10 minutes = 18h05."
+    },
+    {
+        "id": 34,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Tarifs",
+        "enonce": "Un voyageur gare sa voiture un dimanche pendant 5 heures. Le tarif est de 1,15 € par heure. Combien paie-t-il ?",
+        "options": [
+            "4,60 €",
+            "5,75 €",
+            "6,25 €",
+            "7,15 €"
+        ],
+        "reponse_correcte": "5,75 €",
+        "explication": "5 × 1,15 € = 5,75 €."
+    },
+    {
+        "id": 35,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Fractions",
+        "enonce": "Paul mange 1/3 d’une tablette de chocolat. Quelle fraction reste-t-il ?",
+        "options": [
+            "1/3",
+            "2/3",
+            "3/3",
+            "1/2"
+        ],
+        "reponse_correcte": "2/3",
+        "explication": "La tablette entière vaut 3/3. 3/3 - 1/3 = 2/3."
+    },
+    {
+        "id": 36,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Capacité",
+        "enonce": "Un flacon de 75 ml permet de remplir 15 fois un vaporisateur. Quelle est la capacité du vaporisateur ?",
+        "options": [
+            "3 ml",
+            "5 ml",
+            "10 ml",
+            "15 ml"
+        ],
+        "reponse_correcte": "5 ml",
+        "explication": "75 ÷ 15 = 5 ml."
+    },
+    {
+        "id": 37,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Volumes",
+        "enonce": "Si on double la longueur d’un solide, que devient son volume ?",
+        "options": [
+            "Il double",
+            "Il triple",
+            "Il quadruple",
+            "Il reste identique"
+        ],
+        "reponse_correcte": "Il double",
+        "explication": "Si seule la longueur est doublée, le volume est multiplié par 2."
+    },
+    {
+        "id": 38,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Graphiques",
+        "enonce": "Quelle catégorie d’âge achète le moins de pommes d’amour ?",
+        "options": [
+            "10-19 ans",
+            "20-29 ans",
+            "40-49 ans",
+            "50-59 ans"
+        ],
+        "reponse_correcte": "50-59 ans",
+        "explication": "Le graphique montre que les 50-59 ans représentent la plus petite part."
+    },
+    {
+        "id": 39,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Moyennes",
+        "enonce": "Le confiseur vend 245 pommes d’amour sur 7 jours. Quelle est la moyenne par jour ?",
+        "options": [
+            "30",
+            "35",
+            "40",
+            "45"
+        ],
+        "reponse_correcte": "35",
+        "explication": "245 ÷ 7 = 35."
+    },
+    {
+        "id": 40,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Pourcentages",
+        "enonce": "Dans une classe de 25 élèves, 32 % votent pour Fatima. Combien d’élèves cela représente-t-il ?",
+        "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+        ],
+        "reponse_correcte": "8",
+        "explication": "32 % de 25 = 0,32 × 25 = 8."
+    },
+    {
+        "id": 41,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Masses",
+        "enonce": "Quelle masse est la plus légère ?",
+        "options": [
+            "1,5 g",
+            "4 333 mg",
+            "2 500 dg",
+            "0,2 kg"
+        ],
+        "reponse_correcte": "1,5 g",
+        "explication": "1,5 g est plus petit que 4,333 g, 250 g et 200 g."
+    },
+    {
+        "id": 42,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Fractions",
+        "enonce": "Quelle fraction reste-t-il après que Paul mange 1/3 puis Marie mange 1/4 du reste ?",
+        "options": [
+            "1/2",
+            "2/3",
+            "1/3",
+            "1/4"
+        ],
+        "reponse_correcte": "1/2",
+        "explication": "Après Paul, il reste 2/3. Marie mange 1/4 de 2/3 = 1/6. Il reste donc 2/3 - 1/6 = 1/2."
+    },
+    {
+        "id": 43,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Pourcentages",
+        "enonce": "3 élèves sur 25 ont voté pour Mauro. Quel pourcentage cela représente-t-il ?",
+        "options": [
+            "10 %",
+            "12 %",
+            "15 %",
+            "20 %"
+        ],
+        "reponse_correcte": "12 %",
+        "explication": "3 ÷ 25 = 0,12 soit 12 %."
+    },
+    {
+        "id": 44,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Conversions",
+        "enonce": "Quelles grandeurs sont équivalentes ?",
+        "options": [
+            "250 l et 250 dl",
+            "250 l et 2 500 ml",
+            "25 cl et 0,25 l",
+            "12 hm et 12 dm"
+        ],
+        "reponse_correcte": "25 cl et 0,25 l",
+        "explication": "25 cl = 0,25 l."
+    },
+    {
+        "id": 45,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Proportionnalité",
+        "enonce": "Pour 45 m², il faut 6 litres de désherbant. Combien faut-il pour 135 m² ?",
+        "options": [
+            "12 litres",
+            "15 litres",
+            "18 litres",
+            "20 litres"
+        ],
+        "reponse_correcte": "18 litres",
+        "explication": "135 est 3 fois 45, donc 6 × 3 = 18 litres."
+    },
+
+    {
+        "id": 46,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Fractions",
+        "enonce": "Quelle est la moitié de 1/2 ?",
+        "options": [
+            "1/4",
+            "1/3",
+            "2/4",
+            "1"
+        ],
+        "reponse_correcte": "1/4",
+        "explication": "La moitié de 1/2 est 1/4."
+    },
+
+    {
+        "id": 47,
+        "matiere": "Français",
+        "sous_categorie": "Participes passés",
+        "enonce": "Choisis la phrase correcte.",
+        "options": [
+            "Elle est parti",
+            "Elle est partie",
+            "Elle est partir",
+            "Elle est part"
+        ],
+        "reponse_correcte": "Elle est partie",
+        "explication": "Le participe passé s'accorde avec le sujet."
+    },
+
+    {
+        "id": 48,
+        "matiere": "Éveil",
+        "sous_categorie": "Géographie",
+        "enonce": "Quelle est la capitale de la Belgique ?",
+        "options": [
+            "Liège",
+            "Namur",
+            "Bruxelles",
+            "Charleroi"
+        ],
+        "reponse_correcte": "Bruxelles",
+        "explication": "La capitale de la Belgique est Bruxelles."
+    },
+
+    {
+        "id": 49,
+        "matiere": "Mathématiques",
+        "sous_categorie": "Multiplications",
+        "enonce": "Combien font 7 × 8 ?",
+        "options": [
+            "54",
+            "56",
+            "64",
+            "48"
+        ],
+        "reponse_correcte": "56",
+        "explication": "7 multiplié par 8 = 56."
+    },
+
+    {
+        "id": 50,
+        "matiere": "Français",
+        "sous_categorie": "Orthographe",
+        "enonce": "Quel mot est bien orthographié ?",
+        "options": [
+            "Apareil",
+            "Appareil",
+            "Apareil",
+            "Appareille"
+        ],
+        "reponse_correcte": "Appareil",
+        "explication": "Le mot correct est 'Appareil'."
+    },
+    
+  {
+    "id": 1,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction équivaut à 50 % ?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "2/3"
+    ],
+    "reponse_correcte": "1/2",
+    "explication": "50 % correspond à la moitié."
+  },
+  {
+    "id": 2,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "25 % de 200 vaut…",
+    "options": [
+      "25",
+      "40",
+      "50",
+      "75"
+    ],
+    "reponse_correcte": "50",
+    "explication": "25 % de 200 = 0,25 × 200."
+  },
+  {
+    "id": 3,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Proportionnalité",
+    "enonce": "Pour 4 personnes, il faut 100 g de farine. Combien faut-il pour 12 personnes ?",
+    "options": [
+      "150 g",
+      "200 g",
+      "250 g",
+      "300 g"
+    ],
+    "reponse_correcte": "300 g",
+    "explication": "12 personnes = 3 fois 4 personnes."
+  },
+  {
+    "id": 4,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de centimètres dans 5 mètres ?",
+    "options": [
+      "50",
+      "500",
+      "5000",
+      "5"
+    ],
+    "reponse_correcte": "500",
+    "explication": "1 mètre = 100 cm."
+  },
+  {
+    "id": 5,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Heures",
+    "enonce": "Quelle heure est-il 30 minutes après 14h45 ?",
+    "options": [
+      "15h00",
+      "15h05",
+      "15h15",
+      "15h30"
+    ],
+    "reponse_correcte": "15h15",
+    "explication": "14h45 + 30 minutes = 15h15."
+  },
+  {
+    "id": 6,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de millilitres dans 3 litres ?",
+    "options": [
+      "300",
+      "3000",
+      "30",
+      "30000"
+    ],
+    "reponse_correcte": "3000",
+    "explication": "1 litre = 1000 ml."
+  },
+  {
+    "id": 7,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Masses",
+    "enonce": "Quelle masse est la plus légère ?",
+    "options": [
+      "2 kg",
+      "250 g",
+      "1500 g",
+      "1 kg"
+    ],
+    "reponse_correcte": "250 g",
+    "explication": "250 g est inférieur à 1 kg, 1,5 kg et 2 kg."
+  },
+  {
+    "id": 8,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Paul mange 1/4 d’une pizza. Quelle fraction reste-t-il ?",
+    "options": [
+      "1/4",
+      "2/4",
+      "3/4",
+      "4/4"
+    ],
+    "reponse_correcte": "3/4",
+    "explication": "4/4 - 1/4 = 3/4."
+  },
+  {
+    "id": 9,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 8 × 7 ?",
+    "options": [
+      "54",
+      "56",
+      "58",
+      "64"
+    ],
+    "reponse_correcte": "56",
+    "explication": "8 × 7 = 56."
+  },
+  {
+    "id": 10,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 144 ÷ 12 ?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "reponse_correcte": "12",
+    "explication": "144 divisé par 12 = 12."
+  },
+  {
+    "id": 11,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un carré de côté 5 cm ?",
+    "options": [
+      "10 cm²",
+      "15 cm²",
+      "20 cm²",
+      "25 cm²"
+    ],
+    "reponse_correcte": "25 cm²",
+    "explication": "5 × 5 = 25 cm²."
+  },
+  {
+    "id": 12,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un rectangle de 8 cm sur 3 cm ?",
+    "options": [
+      "11 cm",
+      "16 cm",
+      "22 cm",
+      "24 cm"
+    ],
+    "reponse_correcte": "22 cm",
+    "explication": "8 + 8 + 3 + 3 = 22."
+  },
+  {
+    "id": 13,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "10 % de 500 vaut…",
+    "options": [
+      "5",
+      "50",
+      "100",
+      "500"
+    ],
+    "reponse_correcte": "50",
+    "explication": "10 % = un dixième."
+  },
+  {
+    "id": 14,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus grand ?",
+    "options": [
+      "2,05",
+      "2,5",
+      "2,15",
+      "2,09"
+    ],
+    "reponse_correcte": "2,5",
+    "explication": "2,5 est supérieur aux autres nombres."
+  },
+  {
+    "id": 15,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Symétrie",
+    "enonce": "Une figure symétrique possède…",
+    "options": [
+      "un axe de symétrie",
+      "une diagonale",
+      "une hauteur",
+      "un rayon"
+    ],
+    "reponse_correcte": "un axe de symétrie",
+    "explication": "Une figure symétrique possède au moins un axe de symétrie."
+  },
+  {
+    "id": 16,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": [
+      "aparence",
+      "apparence",
+      "aparance",
+      "apparance"
+    ],
+    "reponse_correcte": "apparence",
+    "explication": "Le mot correct est « apparence »."
+  },
+  {
+    "id": 17,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Elle est parti",
+      "Elle est partie",
+      "Elle est partir",
+      "Elle est part"
+    ],
+    "reponse_correcte": "Elle est partie",
+    "explication": "Le participe passé s’accorde avec le sujet."
+  },
+  {
+    "id": 18,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un verbe ?",
+    "options": [
+      "rapidement",
+      "maison",
+      "chanter",
+      "beau"
+    ],
+    "reponse_correcte": "chanter",
+    "explication": "« Chanter » est un verbe."
+  },
+  {
+    "id": 19,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « heureux » ?",
+    "options": [
+      "triste",
+      "content",
+      "furieux",
+      "fatigué"
+    ],
+    "reponse_correcte": "content",
+    "explication": "« Content » est un synonyme de « heureux »."
+  },
+  {
+    "id": 20,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « rapide » ?",
+    "options": [
+      "vite",
+      "lent",
+      "court",
+      "fort"
+    ],
+    "reponse_correcte": "lent",
+    "explication": "« Lent » est le contraire de « rapide »."
+  },
+  {
+    "id": 21,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel est le verbe correctement conjugué ?",
+    "options": [
+      "nous chantons",
+      "nous chantez",
+      "nous chantent",
+      "nous chante"
+    ],
+    "reponse_correcte": "nous chantons",
+    "explication": "Avec « nous », le verbe prend « -ons »."
+  },
+  {
+    "id": 22,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe termine une question ?",
+    "options": [
+      ".",
+      "!",
+      "?",
+      ","
+    ],
+    "reponse_correcte": "?",
+    "explication": "Une phrase interrogative se termine par un point d’interrogation."
+  },
+  {
+    "id": 23,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les chien courent",
+      "Les chiens courent",
+      "Les chiens court",
+      "Les chien court"
+    ],
+    "reponse_correcte": "Les chiens courent",
+    "explication": "Le sujet pluriel entraîne un verbe au pluriel."
+  },
+  {
+    "id": 24,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Dans un texte narratif, qui raconte l’histoire ?",
+    "options": [
+      "le lecteur",
+      "le narrateur",
+      "le héros",
+      "l’auteur"
+    ],
+    "reponse_correcte": "le narrateur",
+    "explication": "Le narrateur raconte l’histoire."
+  },
+  {
+    "id": 25,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de l’école ?",
+    "options": [
+      "tableau",
+      "voiture",
+      "forêt",
+      "bateau"
+    ],
+    "reponse_correcte": "tableau",
+    "explication": "Le tableau est lié à l’école."
+  },
+  {
+    "id": 26,
+    "matiere": "Éveil",
+    "sous_categorie": "Orientation",
+    "enonce": "La province de Liège se trouve…",
+    "options": [
+      "à l’est du Hainaut",
+      "à l’ouest du Hainaut",
+      "au nord du Hainaut",
+      "au sud du Hainaut"
+    ],
+    "reponse_correcte": "à l’est du Hainaut",
+    "explication": "La province de Liège est située à l’est."
+  },
+  {
+    "id": 27,
+    "matiere": "Éveil",
+    "sous_categorie": "Hydrographie",
+    "enonce": "Quel fleuve traverse Namur et Liège ?",
+    "options": [
+      "L’Escaut",
+      "La Meuse",
+      "La Lys",
+      "L’Yser"
+    ],
+    "reponse_correcte": "La Meuse",
+    "explication": "La Meuse traverse plusieurs grandes villes belges."
+  },
+  {
+    "id": 28,
+    "matiere": "Éveil",
+    "sous_categorie": "Continents",
+    "enonce": "Sur quel continent se situe la Belgique ?",
+    "options": [
+      "Afrique",
+      "Asie",
+      "Europe",
+      "Océanie"
+    ],
+    "reponse_correcte": "Europe",
+    "explication": "La Belgique est un pays européen."
+  },
+  {
+    "id": 29,
+    "matiere": "Éveil",
+    "sous_categorie": "Océans",
+    "enonce": "Quel est le plus grand océan ?",
+    "options": [
+      "Atlantique",
+      "Pacifique",
+      "Indien",
+      "Arctique"
+    ],
+    "reponse_correcte": "Pacifique",
+    "explication": "Le Pacifique est le plus vaste."
+  },
+  {
+    "id": 30,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "La Seconde Guerre mondiale a eu lieu au…",
+    "options": [
+      "18e siècle",
+      "19e siècle",
+      "20e siècle",
+      "21e siècle"
+    ],
+    "reponse_correcte": "20e siècle",
+    "explication": "Elle s’est déroulée entre 1939 et 1945."
+  },
+
+  {
+    "id": 51,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 75 % ?",
+    "options": ["1/2", "1/4", "3/4", "2/5"],
+    "reponse_correcte": "3/4",
+    "explication": "75 % = 75/100 = 3/4."
+  },
+  {
+    "id": 52,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "20 % de 150 vaut…",
+    "options": ["15", "20", "30", "45"],
+    "reponse_correcte": "30",
+    "explication": "20 % de 150 = 0,2 × 150."
+  },
+  {
+    "id": 53,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de millimètres dans 2 cm ?",
+    "options": ["2", "20", "200", "2000"],
+    "reponse_correcte": "20",
+    "explication": "1 cm = 10 mm."
+  },
+  {
+    "id": 54,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Proportionnalité",
+    "enonce": "6 pommes coûtent 12 €. Combien coûtent 3 pommes ?",
+    "options": ["3 €", "4 €", "5 €", "6 €"],
+    "reponse_correcte": "6 €",
+    "explication": "3 pommes coûtent la moitié de 12 €."
+  },
+  {
+    "id": 55,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 1h20 après 9h40 ?",
+    "options": ["10h40", "11h00", "11h20", "12h00"],
+    "reponse_correcte": "11h00",
+    "explication": "9h40 + 1h20 = 11h00."
+  },
+  {
+    "id": 56,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 9 × 6 ?",
+    "options": ["45", "48", "54", "56"],
+    "reponse_correcte": "54",
+    "explication": "9 × 6 = 54."
+  },
+  {
+    "id": 57,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 81 ÷ 9 ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "81 divisé par 9 = 9."
+  },
+  {
+    "id": 58,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un rectangle de 6 cm sur 4 cm ?",
+    "options": ["10 cm²", "20 cm²", "24 cm²", "28 cm²"],
+    "reponse_correcte": "24 cm²",
+    "explication": "6 × 4 = 24 cm²."
+  },
+  {
+    "id": 59,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un carré de côté 7 cm ?",
+    "options": ["14 cm", "21 cm", "28 cm", "49 cm"],
+    "reponse_correcte": "28 cm",
+    "explication": "7 + 7 + 7 + 7 = 28."
+  },
+  {
+    "id": 60,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus petit ?",
+    "options": ["1,9", "1,09", "1,99", "1,5"],
+    "reponse_correcte": "1,09",
+    "explication": "1,09 est inférieur aux autres nombres."
+  },
+  {
+    "id": 61,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["adition", "addition", "addission", "adission"],
+    "reponse_correcte": "addition",
+    "explication": "Le mot correct est « addition »."
+  },
+  {
+    "id": 62,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["vous mangez", "vous mangé", "vous mangent", "vous mange"],
+    "reponse_correcte": "vous mangez",
+    "explication": "Avec « vous », le verbe prend « -ez »."
+  },
+  {
+    "id": 63,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « grand » ?",
+    "options": ["petit", "immense", "court", "faible"],
+    "reponse_correcte": "immense",
+    "explication": "« Immense » est un synonyme de « grand »."
+  },
+  {
+    "id": 64,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « chaud » ?",
+    "options": ["brûlant", "tiède", "froid", "sec"],
+    "reponse_correcte": "froid",
+    "explication": "« Froid » est le contraire de « chaud »."
+  },
+  {
+    "id": 65,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un adjectif ?",
+    "options": ["rapidement", "beau", "chanter", "table"],
+    "reponse_correcte": "beau",
+    "explication": "« Beau » est un adjectif qualificatif."
+  },
+  {
+    "id": 66,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe termine une phrase exclamative ?",
+    "options": [".", "?", "!", ","],
+    "reponse_correcte": "!",
+    "explication": "Une phrase exclamative se termine par un point d’exclamation."
+  },
+  {
+    "id": 67,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Qui écrit un livre ?",
+    "options": ["le lecteur", "l’auteur", "le narrateur", "le héros"],
+    "reponse_correcte": "l’auteur",
+    "explication": "L’auteur écrit le livre."
+  },
+  {
+    "id": 68,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les filles joue",
+      "Les fille jouent",
+      "Les filles jouent",
+      "Les filles joues"
+    ],
+    "reponse_correcte": "Les filles jouent",
+    "explication": "Le sujet pluriel demande un verbe au pluriel."
+  },
+  {
+    "id": 69,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la mer ?",
+    "options": ["vague", "montagne", "forêt", "route"],
+    "reponse_correcte": "vague",
+    "explication": "Une vague appartient au vocabulaire de la mer."
+  },
+  {
+    "id": 70,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Ils sont arrivé",
+      "Ils sont arrivés",
+      "Ils sont arriver",
+      "Ils sont arrive"
+    ],
+    "reponse_correcte": "Ils sont arrivés",
+    "explication": "Le participe passé s’accorde avec le sujet pluriel."
+  },
+  {
+    "id": 71,
+    "matiere": "Éveil",
+    "sous_categorie": "Orientation",
+    "enonce": "Le soleil se lève à…",
+    "options": ["l’ouest", "le nord", "l’est", "le sud"],
+    "reponse_correcte": "l’est",
+    "explication": "Le soleil se lève à l’est."
+  },
+  {
+    "id": 72,
+    "matiere": "Éveil",
+    "sous_categorie": "Hydrographie",
+    "enonce": "Comment appelle-t-on le point où deux rivières se rejoignent ?",
+    "options": ["une rive", "une source", "un confluent", "un delta"],
+    "reponse_correcte": "un confluent",
+    "explication": "Le confluent est la rencontre entre deux cours d’eau."
+  },
+  {
+    "id": 73,
+    "matiere": "Éveil",
+    "sous_categorie": "Continents",
+    "enonce": "Quel continent est le plus grand ?",
+    "options": ["Afrique", "Europe", "Asie", "Océanie"],
+    "reponse_correcte": "Asie",
+    "explication": "L’Asie est le plus vaste continent."
+  },
+  {
+    "id": 74,
+    "matiere": "Éveil",
+    "sous_categorie": "Océans",
+    "enonce": "Quel océan borde l’Europe à l’ouest ?",
+    "options": [
+      "Océan Pacifique",
+      "Océan Indien",
+      "Océan Atlantique",
+      "Océan Arctique"
+    ],
+    "reponse_correcte": "Océan Atlantique",
+    "explication": "L’Europe est bordée par l’Atlantique."
+  },
+  {
+    "id": 75,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quelle période vient après le Moyen Âge ?",
+    "options": [
+      "La Préhistoire",
+      "Les Temps modernes",
+      "L’Antiquité",
+      "Le Néolithique"
+    ],
+    "reponse_correcte": "Les Temps modernes",
+    "explication": "Les Temps modernes suivent le Moyen Âge."
+  },
+  {
+    "id": 76,
+    "matiere": "Éveil",
+    "sous_categorie": "Paysages",
+    "enonce": "Quel paysage contient le plus de bâtiments ?",
+    "options": [
+      "le paysage rural",
+      "le paysage urbain",
+      "le paysage forestier",
+      "le paysage agricole"
+    ],
+    "reponse_correcte": "le paysage urbain",
+    "explication": "Les villes comportent beaucoup de constructions."
+  },
+  {
+    "id": 77,
+    "matiere": "Éveil",
+    "sous_categorie": "Saisons",
+    "enonce": "Quelle saison commence en décembre ?",
+    "options": ["printemps", "été", "automne", "hiver"],
+    "reponse_correcte": "hiver",
+    "explication": "L’hiver débute en décembre."
+  },
+  {
+    "id": 78,
+    "matiere": "Éveil",
+    "sous_categorie": "Cartographie",
+    "enonce": "Quel outil permet de connaître la signification des symboles sur une carte ?",
+    "options": ["le titre", "la légende", "la boussole", "l’échelle"],
+    "reponse_correcte": "la légende",
+    "explication": "La légende explique les symboles."
+  },
+  {
+    "id": 79,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe permet de respirer ?",
+    "options": ["le cœur", "les poumons", "le cerveau", "l’estomac"],
+    "reponse_correcte": "les poumons",
+    "explication": "Les poumons servent à respirer."
+  },
+  {
+    "id": 80,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle planète est surnommée la planète rouge ?",
+    "options": ["Mars", "Jupiter", "Vénus", "Mercure"],
+    "reponse_correcte": "Mars",
+    "explication": "Mars est appelée la planète rouge."
+  },
+  {
+    "id": 81,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 25 % ?",
+    "options": ["1/2", "1/4", "3/4", "2/5"],
+    "reponse_correcte": "1/4",
+    "explication": "25 % = 25/100 = 1/4."
+  },
+  {
+    "id": 82,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "50 % de 80 vaut…",
+    "options": ["20", "30", "40", "50"],
+    "reponse_correcte": "40",
+    "explication": "50 % correspond à la moitié."
+  },
+  {
+    "id": 83,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de grammes dans 3 kg ?",
+    "options": ["30", "300", "3000", "30000"],
+    "reponse_correcte": "3000",
+    "explication": "1 kg = 1000 g."
+  },
+  {
+    "id": 84,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 2 heures après 16h30 ?",
+    "options": ["17h30", "18h00", "18h30", "19h30"],
+    "reponse_correcte": "18h30",
+    "explication": "16h30 + 2h = 18h30."
+  },
+  {
+    "id": 85,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 12 × 8 ?",
+    "options": ["84", "86", "96", "108"],
+    "reponse_correcte": "96",
+    "explication": "12 × 8 = 96."
+  },
+  {
+    "id": 86,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 72 ÷ 8 ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "72 ÷ 8 = 9."
+  },
+  {
+    "id": 87,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de centilitres dans 2 litres ?",
+    "options": ["2", "20", "200", "2000"],
+    "reponse_correcte": "200",
+    "explication": "1 litre = 100 cl."
+  },
+  {
+    "id": 88,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un rectangle de 9 cm sur 2 cm ?",
+    "options": ["11 cm²", "18 cm²", "20 cm²", "22 cm²"],
+    "reponse_correcte": "18 cm²",
+    "explication": "9 × 2 = 18 cm²."
+  },
+  {
+    "id": 89,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un triangle de côtés 3 cm, 4 cm et 5 cm ?",
+    "options": ["10 cm", "11 cm", "12 cm", "13 cm"],
+    "reponse_correcte": "12 cm",
+    "explication": "3 + 4 + 5 = 12."
+  },
+  {
+    "id": 90,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus grand ?",
+    "options": ["3,09", "3,9", "3,19", "3,5"],
+    "reponse_correcte": "3,9",
+    "explication": "3,9 est le plus grand nombre."
+  },
+  {
+    "id": 91,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["dificile", "difficille", "difficile", "diffficile"],
+    "reponse_correcte": "difficile",
+    "explication": "Le mot correct est « difficile »."
+  },
+  {
+    "id": 92,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["ils finit", "ils finissent", "ils finisser", "ils finisse"],
+    "reponse_correcte": "ils finissent",
+    "explication": "Avec « ils », le verbe prend « -issent »."
+  },
+  {
+    "id": 93,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « commencer » ?",
+    "options": ["terminer", "débuter", "fermer", "partir"],
+    "reponse_correcte": "débuter",
+    "explication": "« Débuter » signifie commencer."
+  },
+  {
+    "id": 94,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « monter » ?",
+    "options": ["grimper", "descendre", "courir", "sauter"],
+    "reponse_correcte": "descendre",
+    "explication": "« Descendre » est le contraire de « monter »."
+  },
+  {
+    "id": 95,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un nom commun ?",
+    "options": ["courir", "lentement", "maison", "beau"],
+    "reponse_correcte": "maison",
+    "explication": "« Maison » est un nom commun."
+  },
+  {
+    "id": 96,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe sépare les éléments d’une liste ?",
+    "options": [".", ",", "?", "!"],
+    "reponse_correcte": ",",
+    "explication": "La virgule sépare les éléments."
+  },
+  {
+    "id": 97,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Dans une histoire, comment appelle-t-on le personnage principal ?",
+    "options": ["le narrateur", "l’auteur", "le héros", "le lecteur"],
+    "reponse_correcte": "le héros",
+    "explication": "Le héros est le personnage principal."
+  },
+  {
+    "id": 98,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les oiseaux vole",
+      "Les oiseaux volent",
+      "Les oiseau volent",
+      "Les oiseaux voles"
+    ],
+    "reponse_correcte": "Les oiseaux volent",
+    "explication": "Le sujet pluriel entraîne un verbe au pluriel."
+  },
+  {
+    "id": 99,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical du sport ?",
+    "options": ["ballon", "forêt", "rivière", "cuisine"],
+    "reponse_correcte": "ballon",
+    "explication": "Le ballon est lié au sport."
+  },
+  {
+    "id": 100,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Elles sont tombé",
+      "Elles sont tombées",
+      "Elles sont tomber",
+      "Elles sont tombe"
+    ],
+    "reponse_correcte": "Elles sont tombées",
+    "explication": "Le participe passé s’accorde avec le sujet féminin pluriel."
+  },
+
+  {
+    "id": 101,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 20 % ?",
+    "options": ["1/2", "1/5", "1/4", "2/5"],
+    "reponse_correcte": "1/5",
+    "explication": "20 % = 20/100 = 1/5."
+  },
+  {
+    "id": 102,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "5 % de 400 vaut…",
+    "options": ["10", "15", "20", "25"],
+    "reponse_correcte": "20",
+    "explication": "5 % de 400 = 0,05 × 400."
+  },
+  {
+    "id": 103,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de mètres dans 3 kilomètres ?",
+    "options": ["30", "300", "3000", "30000"],
+    "reponse_correcte": "3000",
+    "explication": "1 km = 1000 m."
+  },
+  {
+    "id": 104,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 50 minutes après 7h15 ?",
+    "options": ["7h55", "8h05", "8h15", "8h25"],
+    "reponse_correcte": "8h05",
+    "explication": "7h15 + 50 minutes = 8h05."
+  },
+  {
+    "id": 105,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 11 × 9 ?",
+    "options": ["88", "90", "99", "101"],
+    "reponse_correcte": "99",
+    "explication": "11 × 9 = 99."
+  },
+  {
+    "id": 106,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 96 ÷ 12 ?",
+    "options": ["6", "7", "8", "9"],
+    "reponse_correcte": "8",
+    "explication": "96 ÷ 12 = 8."
+  },
+  {
+    "id": 107,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de litres dans 5000 ml ?",
+    "options": ["0,5", "5", "50", "500"],
+    "reponse_correcte": "5",
+    "explication": "5000 ml = 5 litres."
+  },
+  {
+    "id": 108,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un rectangle de 10 cm sur 3 cm ?",
+    "options": ["13 cm²", "20 cm²", "30 cm²", "40 cm²"],
+    "reponse_correcte": "30 cm²",
+    "explication": "10 × 3 = 30 cm²."
+  },
+  {
+    "id": 109,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un carré de côté 9 cm ?",
+    "options": ["18 cm", "27 cm", "36 cm", "81 cm"],
+    "reponse_correcte": "36 cm",
+    "explication": "9 × 4 = 36."
+  },
+  {
+    "id": 110,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus petit ?",
+    "options": ["4,2", "4,02", "4,5", "4,12"],
+    "reponse_correcte": "4,02",
+    "explication": "4,02 est inférieur aux autres nombres."
+  },
+  {
+    "id": 111,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["méssage", "message", "messsage", "mesage"],
+    "reponse_correcte": "message",
+    "explication": "Le mot correct est « message »."
+  },
+  {
+    "id": 112,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["nous finissons", "nous finissez", "nous finit", "nous finisse"],
+    "reponse_correcte": "nous finissons",
+    "explication": "Avec « nous », le verbe prend « -ons »."
+  },
+  {
+    "id": 113,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « joli » ?",
+    "options": ["laid", "beau", "sale", "rapide"],
+    "reponse_correcte": "beau",
+    "explication": "« Beau » est un synonyme de « joli »."
+  },
+  {
+    "id": 114,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « entrer » ?",
+    "options": ["ouvrir", "sortir", "marcher", "parler"],
+    "reponse_correcte": "sortir",
+    "explication": "« Sortir » est le contraire de « entrer »."
+  },
+  {
+    "id": 115,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un adverbe ?",
+    "options": ["courir", "rapidement", "table", "bleu"],
+    "reponse_correcte": "rapidement",
+    "explication": "« Rapidement » est un adverbe."
+  },
+  {
+    "id": 116,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe utilise-t-on pour citer une parole ?",
+    "options": ["les guillemets", "la virgule", "le point", "les parenthèses"],
+    "reponse_correcte": "les guillemets",
+    "explication": "Les guillemets encadrent une citation."
+  },
+  {
+    "id": 117,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Comment appelle-t-on le résumé d’un livre au dos de la couverture ?",
+    "options": ["une légende", "un titre", "un résumé", "une biographie"],
+    "reponse_correcte": "un résumé",
+    "explication": "Le résumé présente brièvement l’histoire."
+  },
+  {
+    "id": 118,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les chats dort",
+      "Les chats dorment",
+      "Les chat dorment",
+      "Les chats dorme"
+    ],
+    "reponse_correcte": "Les chats dorment",
+    "explication": "Le sujet pluriel demande un verbe au pluriel."
+  },
+  {
+    "id": 119,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la musique ?",
+    "options": ["piano", "camion", "rivière", "forêt"],
+    "reponse_correcte": "piano",
+    "explication": "Le piano est un instrument de musique."
+  },
+  {
+    "id": 120,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Nous sommes arrivé",
+      "Nous sommes arrivés",
+      "Nous sommes arriver",
+      "Nous sommes arrive"
+    ],
+    "reponse_correcte": "Nous sommes arrivés",
+    "explication": "Le participe passé s’accorde avec le sujet."
+  },
+  {
+    "id": 121,
+    "matiere": "Éveil",
+    "sous_categorie": "Orientation",
+    "enonce": "Sur une carte, où se trouve généralement le nord ?",
+    "options": ["en bas", "à droite", "à gauche", "en haut"],
+    "reponse_correcte": "en haut",
+    "explication": "Le nord est généralement représenté en haut."
+  },
+  {
+    "id": 122,
+    "matiere": "Éveil",
+    "sous_categorie": "Hydrographie",
+    "enonce": "Quel cours d’eau est le plus petit ?",
+    "options": ["un fleuve", "une rivière", "un océan", "une mer"],
+    "reponse_correcte": "une rivière",
+    "explication": "Une rivière est plus petite qu’un fleuve."
+  },
+  {
+    "id": 123,
+    "matiere": "Éveil",
+    "sous_categorie": "Continents",
+    "enonce": "Combien existe-t-il de continents ?",
+    "options": ["5", "6", "7", "8"],
+    "reponse_correcte": "7",
+    "explication": "On compte généralement 7 continents."
+  },
+  {
+    "id": 124,
+    "matiere": "Éveil",
+    "sous_categorie": "Océans",
+    "enonce": "Quel océan se situe entre l’Europe et l’Amérique ?",
+    "options": [
+      "Pacifique",
+      "Atlantique",
+      "Indien",
+      "Arctique"
+    ],
+    "reponse_correcte": "Atlantique",
+    "explication": "L’Atlantique sépare l’Europe et l’Amérique."
+  },
+  {
+    "id": 125,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quelle période vient avant le Moyen Âge ?",
+    "options": [
+      "L’Antiquité",
+      "La Renaissance",
+      "Les Temps modernes",
+      "La Préhistoire"
+    ],
+    "reponse_correcte": "L’Antiquité",
+    "explication": "L’Antiquité précède le Moyen Âge."
+  },
+  {
+    "id": 126,
+    "matiere": "Éveil",
+    "sous_categorie": "Paysages",
+    "enonce": "Quel paysage contient principalement des champs ?",
+    "options": [
+      "le paysage urbain",
+      "le paysage rural",
+      "le paysage industriel",
+      "le paysage portuaire"
+    ],
+    "reponse_correcte": "le paysage rural",
+    "explication": "Les campagnes possèdent beaucoup de champs."
+  },
+  {
+    "id": 127,
+    "matiere": "Éveil",
+    "sous_categorie": "Saisons",
+    "enonce": "Quelle saison suit l’hiver ?",
+    "options": ["été", "automne", "printemps", "saison sèche"],
+    "reponse_correcte": "printemps",
+    "explication": "Le printemps vient après l’hiver."
+  },
+  {
+    "id": 128,
+    "matiere": "Éveil",
+    "sous_categorie": "Cartographie",
+    "enonce": "Quel outil indique les directions sur une carte ?",
+    "options": ["la règle", "la boussole", "la légende", "le titre"],
+    "reponse_correcte": "la boussole",
+    "explication": "La boussole indique le nord, sud, est et ouest."
+  },
+  {
+    "id": 129,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe pompe le sang dans le corps ?",
+    "options": ["le cerveau", "les poumons", "le cœur", "l’estomac"],
+    "reponse_correcte": "le cœur",
+    "explication": "Le cœur fait circuler le sang."
+  },
+  {
+    "id": 130,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle planète est la plus proche du Soleil ?",
+    "options": ["Mars", "Mercure", "Jupiter", "Saturne"],
+    "reponse_correcte": "Mercure",
+    "explication": "Mercure est la planète la plus proche du Soleil."
+  },
+  {
+    "id": 131,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 10 % ?",
+    "options": ["1/2", "1/10", "1/5", "1/4"],
+    "reponse_correcte": "1/10",
+    "explication": "10 % = 10/100 = 1/10."
+  },
+  {
+    "id": 132,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "30 % de 90 vaut…",
+    "options": ["18", "21", "27", "30"],
+    "reponse_correcte": "27",
+    "explication": "30 % de 90 = 0,3 × 90."
+  },
+  {
+    "id": 133,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de centilitres dans 1 litre ?",
+    "options": ["10", "100", "1000", "10000"],
+    "reponse_correcte": "100",
+    "explication": "1 litre = 100 cl."
+  },
+  {
+    "id": 134,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 35 minutes après 18h40 ?",
+    "options": ["19h05", "19h15", "19h25", "19h35"],
+    "reponse_correcte": "19h15",
+    "explication": "18h40 + 35 minutes = 19h15."
+  },
+  {
+    "id": 135,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 7 × 12 ?",
+    "options": ["72", "84", "96", "108"],
+    "reponse_correcte": "84",
+    "explication": "7 × 12 = 84."
+  },
+  {
+    "id": 136,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 63 ÷ 7 ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "63 ÷ 7 = 9."
+  },
+  {
+    "id": 137,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de millilitres dans 4 litres ?",
+    "options": ["400", "4000", "40", "40000"],
+    "reponse_correcte": "4000",
+    "explication": "1 litre = 1000 ml."
+  },
+  {
+    "id": 138,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un carré de côté 8 cm ?",
+    "options": ["16 cm²", "32 cm²", "64 cm²", "80 cm²"],
+    "reponse_correcte": "64 cm²",
+    "explication": "8 × 8 = 64 cm²."
+  },
+  {
+    "id": 139,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un rectangle de 12 cm sur 5 cm ?",
+    "options": ["17 cm", "24 cm", "34 cm", "60 cm"],
+    "reponse_correcte": "34 cm",
+    "explication": "12 + 12 + 5 + 5 = 34."
+  },
+  {
+    "id": 140,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus grand ?",
+    "options": ["5,09", "5,9", "5,19", "5,5"],
+    "reponse_correcte": "5,9",
+    "explication": "5,9 est le plus grand nombre."
+  },
+  {
+    "id": 141,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["famille", "famile", "famillle", "fammile"],
+    "reponse_correcte": "famille",
+    "explication": "Le mot correct est « famille »."
+  },
+  {
+    "id": 142,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["tu prends", "tu prend", "tu prent", "tu prendre"],
+    "reponse_correcte": "tu prends",
+    "explication": "Avec « tu », on écrit « prends »."
+  },
+  {
+    "id": 143,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « parler » ?",
+    "options": ["marcher", "discuter", "manger", "dormir"],
+    "reponse_correcte": "discuter",
+    "explication": "« Discuter » est un synonyme de « parler »."
+  },
+  {
+    "id": 144,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « heureux » ?",
+    "options": ["content", "joyeux", "triste", "amusé"],
+    "reponse_correcte": "triste",
+    "explication": "« Triste » est le contraire de « heureux »."
+  },
+  {
+    "id": 145,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un pronom ?",
+    "options": ["manger", "beau", "ils", "rapidement"],
+    "reponse_correcte": "ils",
+    "explication": "« Ils » est un pronom personnel."
+  },
+  {
+    "id": 146,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe marque une pause courte dans une phrase ?",
+    "options": ["?", ".", ",", "!"],
+    "reponse_correcte": ",",
+    "explication": "La virgule marque une courte pause."
+  },
+  {
+    "id": 147,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Comment appelle-t-on une histoire imaginaire ?",
+    "options": ["un documentaire", "une fiction", "un règlement", "une carte"],
+    "reponse_correcte": "une fiction",
+    "explication": "Une fiction raconte une histoire inventée."
+  },
+  {
+    "id": 148,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les voitures roule",
+      "Les voiture roulent",
+      "Les voitures roulent",
+      "Les voitures roules"
+    ],
+    "reponse_correcte": "Les voitures roulent",
+    "explication": "Le sujet pluriel demande un verbe au pluriel."
+  },
+  {
+    "id": 149,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la cuisine ?",
+    "options": ["poêle", "montagne", "nuage", "ordinateur"],
+    "reponse_correcte": "poêle",
+    "explication": "Une poêle est utilisée en cuisine."
+  },
+  {
+    "id": 150,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Elle est montée",
+      "Elle est monté",
+      "Elle est monter",
+      "Elle est monte"
+    ],
+    "reponse_correcte": "Elle est montée",
+    "explication": "Le participe passé s’accorde avec le sujet féminin."
+  },
+
+  {
+    "id": 151,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 50 % de 8 ?",
+    "options": ["2", "3", "4", "5"],
+    "reponse_correcte": "4",
+    "explication": "50 % correspond à la moitié de 8."
+  },
+  {
+    "id": 152,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "15 % de 200 vaut…",
+    "options": ["15", "20", "30", "40"],
+    "reponse_correcte": "30",
+    "explication": "15 % de 200 = 0,15 × 200."
+  },
+  {
+    "id": 153,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de millimètres dans 5 cm ?",
+    "options": ["5", "50", "500", "5000"],
+    "reponse_correcte": "50",
+    "explication": "1 cm = 10 mm."
+  },
+  {
+    "id": 154,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 25 minutes après 10h50 ?",
+    "options": ["11h05", "11h10", "11h15", "11h25"],
+    "reponse_correcte": "11h15",
+    "explication": "10h50 + 25 minutes = 11h15."
+  },
+  {
+    "id": 155,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 6 × 11 ?",
+    "options": ["56", "60", "66", "72"],
+    "reponse_correcte": "66",
+    "explication": "6 × 11 = 66."
+  },
+  {
+    "id": 156,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 84 ÷ 7 ?",
+    "options": ["10", "11", "12", "13"],
+    "reponse_correcte": "12",
+    "explication": "84 ÷ 7 = 12."
+  },
+  {
+    "id": 157,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de centilitres dans 3 litres ?",
+    "options": ["30", "300", "3000", "3"],
+    "reponse_correcte": "300",
+    "explication": "1 litre = 100 cl."
+  },
+  {
+    "id": 158,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un rectangle de 7 cm sur 6 cm ?",
+    "options": ["13 cm²", "36 cm²", "42 cm²", "49 cm²"],
+    "reponse_correcte": "42 cm²",
+    "explication": "7 × 6 = 42 cm²."
+  },
+  {
+    "id": 159,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un carré de côté 11 cm ?",
+    "options": ["22 cm", "33 cm", "44 cm", "121 cm"],
+    "reponse_correcte": "44 cm",
+    "explication": "11 × 4 = 44."
+  },
+  {
+    "id": 160,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus petit ?",
+    "options": ["6,01", "6,1", "6,11", "6,5"],
+    "reponse_correcte": "6,01",
+    "explication": "6,01 est inférieur aux autres nombres."
+  },
+  {
+    "id": 161,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["vacance", "vacances", "vaccances", "vacanse"],
+    "reponse_correcte": "vacances",
+    "explication": "Le mot correct est « vacances »."
+  },
+  {
+    "id": 162,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["elles parlent", "elles parle", "elles parler", "elles parles"],
+    "reponse_correcte": "elles parlent",
+    "explication": "Avec « elles », le verbe prend « -ent »."
+  },
+  {
+    "id": 163,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « regarder » ?",
+    "options": ["observer", "casser", "partir", "sauter"],
+    "reponse_correcte": "observer",
+    "explication": "« Observer » signifie regarder attentivement."
+  },
+  {
+    "id": 164,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « ouvrir » ?",
+    "options": ["fermer", "entrer", "soulever", "marcher"],
+    "reponse_correcte": "fermer",
+    "explication": "« Fermer » est le contraire de « ouvrir »."
+  },
+  {
+    "id": 165,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un verbe ?",
+    "options": ["beau", "courir", "lentement", "table"],
+    "reponse_correcte": "courir",
+    "explication": "« Courir » est un verbe."
+  },
+  {
+    "id": 166,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe termine une phrase déclarative ?",
+    "options": ["?", "!", ".", ","],
+    "reponse_correcte": ".",
+    "explication": "Une phrase déclarative se termine par un point."
+  },
+  {
+    "id": 167,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Comment appelle-t-on une histoire racontée en images ?",
+    "options": ["un roman", "une bande dessinée", "un dictionnaire", "un poème"],
+    "reponse_correcte": "une bande dessinée",
+    "explication": "Une BD raconte une histoire avec des images."
+  },
+  {
+    "id": 168,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les enfants jouent",
+      "Les enfants joue",
+      "Les enfant jouent",
+      "Les enfants joues"
+    ],
+    "reponse_correcte": "Les enfants jouent",
+    "explication": "Le sujet pluriel demande un verbe au pluriel."
+  },
+  {
+    "id": 169,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de l’hiver ?",
+    "options": ["neige", "plage", "soleil", "glace"],
+    "reponse_correcte": "neige",
+    "explication": "La neige est liée à l’hiver."
+  },
+  {
+    "id": 170,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Ils sont partis",
+      "Ils sont parti",
+      "Ils sont partir",
+      "Ils sont parte"
+    ],
+    "reponse_correcte": "Ils sont partis",
+    "explication": "Le participe passé s’accorde avec le sujet masculin pluriel."
+  },
+  {
+    "id": 171,
+    "matiere": "Éveil",
+    "sous_categorie": "Orientation",
+    "enonce": "Quel point cardinal est opposé au nord ?",
+    "options": ["l’est", "l’ouest", "le sud", "le centre"],
+    "reponse_correcte": "le sud",
+    "explication": "Le sud est opposé au nord."
+  },
+  {
+    "id": 172,
+    "matiere": "Éveil",
+    "sous_categorie": "Hydrographie",
+    "enonce": "Comment appelle-t-on l’endroit où naît une rivière ?",
+    "options": ["le confluent", "la source", "la rive", "le delta"],
+    "reponse_correcte": "la source",
+    "explication": "La source est le point de départ d’un cours d’eau."
+  },
+  {
+    "id": 173,
+    "matiere": "Éveil",
+    "sous_categorie": "Continents",
+    "enonce": "Quel continent est situé au sud de l’Europe ?",
+    "options": ["Afrique", "Asie", "Océanie", "Amérique"],
+    "reponse_correcte": "Afrique",
+    "explication": "L’Afrique se situe au sud de l’Europe."
+  },
+  {
+    "id": 174,
+    "matiere": "Éveil",
+    "sous_categorie": "Océans",
+    "enonce": "Quel océan est le plus froid ?",
+    "options": [
+      "Atlantique",
+      "Indien",
+      "Arctique",
+      "Pacifique"
+    ],
+    "reponse_correcte": "Arctique",
+    "explication": "L’océan Arctique est le plus froid."
+  },
+  {
+    "id": 175,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quelle période correspond aux châteaux forts ?",
+    "options": [
+      "Antiquité",
+      "Moyen Âge",
+      "Préhistoire",
+      "Époque contemporaine"
+    ],
+    "reponse_correcte": "Moyen Âge",
+    "explication": "Les châteaux forts sont caractéristiques du Moyen Âge."
+  },
+  {
+    "id": 176,
+    "matiere": "Éveil",
+    "sous_categorie": "Paysages",
+    "enonce": "Quel paysage est principalement composé d’usines ?",
+    "options": [
+      "paysage rural",
+      "paysage forestier",
+      "paysage industriel",
+      "paysage maritime"
+    ],
+    "reponse_correcte": "paysage industriel",
+    "explication": "Les usines se trouvent dans les zones industrielles."
+  },
+  {
+    "id": 177,
+    "matiere": "Éveil",
+    "sous_categorie": "Saisons",
+    "enonce": "Quelle saison précède l’été ?",
+    "options": ["automne", "printemps", "hiver", "saison sèche"],
+    "reponse_correcte": "printemps",
+    "explication": "Le printemps vient avant l’été."
+  },
+  {
+    "id": 178,
+    "matiere": "Éveil",
+    "sous_categorie": "Cartographie",
+    "enonce": "Quel élément indique la distance réelle sur une carte ?",
+    "options": ["la légende", "l’échelle", "la rose des vents", "le titre"],
+    "reponse_correcte": "l’échelle",
+    "explication": "L’échelle permet de mesurer les distances."
+  },
+  {
+    "id": 179,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe permet de penser ?",
+    "options": ["le cœur", "les poumons", "le cerveau", "le foie"],
+    "reponse_correcte": "le cerveau",
+    "explication": "Le cerveau contrôle la pensée."
+  },
+  {
+    "id": 180,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle planète possède des anneaux visibles ?",
+    "options": ["Mars", "Vénus", "Saturne", "Mercure"],
+    "reponse_correcte": "Saturne",
+    "explication": "Saturne est célèbre pour ses anneaux."
+  },
+  {
+    "id": 181,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 80 % ?",
+    "options": ["1/2", "2/5", "4/5", "3/4"],
+    "reponse_correcte": "4/5",
+    "explication": "80 % = 80/100 = 4/5."
+  },
+  {
+    "id": 182,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Pourcentages",
+    "enonce": "40 % de 50 vaut…",
+    "options": ["10", "15", "20", "25"],
+    "reponse_correcte": "20",
+    "explication": "40 % de 50 = 0,4 × 50."
+  },
+  {
+    "id": 183,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Conversions",
+    "enonce": "Combien y a-t-il de grammes dans 2,5 kg ?",
+    "options": ["25", "250", "2500", "25000"],
+    "reponse_correcte": "2500",
+    "explication": "2,5 kg = 2500 g."
+  },
+  {
+    "id": 184,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle heure est-il 1h45 après 15h30 ?",
+    "options": ["16h45", "17h00", "17h15", "17h30"],
+    "reponse_correcte": "17h15",
+    "explication": "15h30 + 1h45 = 17h15."
+  },
+  {
+    "id": 185,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Multiplications",
+    "enonce": "Combien font 13 × 7 ?",
+    "options": ["81", "84", "91", "98"],
+    "reponse_correcte": "91",
+    "explication": "13 × 7 = 91."
+  },
+  {
+    "id": 186,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Divisions",
+    "enonce": "Combien font 54 ÷ 6 ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "54 ÷ 6 = 9."
+  },
+  {
+    "id": 187,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Volumes",
+    "enonce": "Combien y a-t-il de litres dans 7000 ml ?",
+    "options": ["0,7", "7", "70", "700"],
+    "reponse_correcte": "7",
+    "explication": "7000 ml = 7 litres."
+  },
+  {
+    "id": 188,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Aires",
+    "enonce": "Quelle est l’aire d’un carré de côté 9 cm ?",
+    "options": ["18 cm²", "36 cm²", "81 cm²", "90 cm²"],
+    "reponse_correcte": "81 cm²",
+    "explication": "9 × 9 = 81 cm²."
+  },
+  {
+    "id": 189,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Périmètres",
+    "enonce": "Quel est le périmètre d’un rectangle de 15 cm sur 4 cm ?",
+    "options": ["19 cm", "30 cm", "38 cm", "60 cm"],
+    "reponse_correcte": "38 cm",
+    "explication": "15 + 15 + 4 + 4 = 38."
+  },
+  {
+    "id": 190,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Nombres décimaux",
+    "enonce": "Quel nombre est le plus grand ?",
+    "options": ["7,07", "7,7", "7,17", "7,5"],
+    "reponse_correcte": "7,7",
+    "explication": "7,7 est supérieur aux autres nombres."
+  },
+  {
+    "id": 191,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement orthographié ?",
+    "options": ["camion", "cammion", "camionn", "camionn"],
+    "reponse_correcte": "camion",
+    "explication": "Le mot correct est « camion »."
+  },
+  {
+    "id": 192,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Quel verbe est correctement conjugué ?",
+    "options": ["je viens", "je vient", "je venir", "je vien"],
+    "reponse_correcte": "je viens",
+    "explication": "Avec « je », on écrit « viens »."
+  },
+  {
+    "id": 193,
+    "matiere": "Français",
+    "sous_categorie": "Synonymes",
+    "enonce": "Quel est le synonyme de « rapide » ?",
+    "options": ["lent", "vite", "petit", "faible"],
+    "reponse_correcte": "vite",
+    "explication": "« Vite » signifie rapide."
+  },
+  {
+    "id": 194,
+    "matiere": "Français",
+    "sous_categorie": "Antonymes",
+    "enonce": "Quel est l’antonyme de « monter » ?",
+    "options": ["grimper", "descendre", "sauter", "courir"],
+    "reponse_correcte": "descendre",
+    "explication": "« Descendre » est le contraire de « monter »."
+  },
+  {
+    "id": 195,
+    "matiere": "Français",
+    "sous_categorie": "Nature des mots",
+    "enonce": "Quel mot est un adjectif ?",
+    "options": ["courir", "lentement", "bleu", "table"],
+    "reponse_correcte": "bleu",
+    "explication": "« Bleu » est un adjectif qualificatif."
+  },
+  {
+    "id": 196,
+    "matiere": "Français",
+    "sous_categorie": "Ponctuation",
+    "enonce": "Quel signe exprime une forte émotion ?",
+    "options": [".", ",", "?", "!"],
+    "reponse_correcte": "!",
+    "explication": "Le point d’exclamation marque une émotion."
+  },
+  {
+    "id": 197,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Comment appelle-t-on un texte qui raconte des faits réels ?",
+    "options": ["une fiction", "un documentaire", "un poème", "une légende"],
+    "reponse_correcte": "un documentaire",
+    "explication": "Un documentaire présente des faits réels."
+  },
+  {
+    "id": 198,
+    "matiere": "Français",
+    "sous_categorie": "Accords",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Les fleurs poussent",
+      "Les fleurs pousse",
+      "Les fleur poussent",
+      "Les fleurs pousses"
+    ],
+    "reponse_correcte": "Les fleurs poussent",
+    "explication": "Le sujet pluriel demande un verbe au pluriel."
+  },
+  {
+    "id": 199,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la montagne ?",
+    "options": ["sommet", "poisson", "clavier", "voiture"],
+    "reponse_correcte": "sommet",
+    "explication": "Un sommet se trouve en montagne."
+  },
+  {
+    "id": 200,
+    "matiere": "Français",
+    "sous_categorie": "Participes passés",
+    "enonce": "Quelle phrase est correcte ?",
+    "options": [
+      "Nous sommes restés",
+      "Nous sommes resté",
+      "Nous sommes rester",
+      "Nous sommes reste"
+    ],
+    "reponse_correcte": "Nous sommes restés",
+    "explication": "Le participe passé s’accorde avec le sujet masculin pluriel."
+  },
+  {
+    "id": 201,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Nathan achète 4 boissons à 2 € chacune et un sandwich à 5 €. Combien paie-t-il au total ?",
+    "options": ["8 €", "10 €", "11 €", "13 €"],
+    "reponse_correcte": "13 €",
+    "explication": "4 × 2 € = 8 €, puis 8 € + 5 € = 13 €."
+  },
+  {
+    "id": 202,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Julie met ses bottes et son manteau avant de sortir. Quel temps fait-il probablement ?",
+    "options": ["Il fait chaud", "Il pleut", "Il y a du vent", "Il neige"],
+    "reponse_correcte": "Il neige",
+    "explication": "Les bottes et le manteau sont utiles quand il fait froid ou qu’il neige."
+  },
+  {
+    "id": 203,
+    "matiere": "Éveil",
+    "sous_categorie": "Chronologie",
+    "enonce": "Quel événement se déroule normalement en dernier ?",
+    "options": [
+      "Le petit-déjeuner",
+      "Le réveil",
+      "Le coucher",
+      "Le trajet vers l’école"
+    ],
+    "reponse_correcte": "Le coucher",
+    "explication": "Le coucher se déroule à la fin de la journée."
+  },
+  {
+    "id": 204,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 3 - 6 - 9 - 12 - ?",
+    "options": ["13", "14", "15", "16"],
+    "reponse_correcte": "15",
+    "explication": "On ajoute 3 à chaque fois."
+  },
+  {
+    "id": 205,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot complète la phrase ? « Le lion pousse un grand ... »",
+    "options": ["rugissement", "miaulement", "aboiement", "chant"],
+    "reponse_correcte": "rugissement",
+    "explication": "Le lion rugit."
+  },
+  {
+    "id": 206,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Pourquoi boit-on de l’eau chaque jour ?",
+    "options": [
+      "Pour respirer",
+      "Pour rester hydraté",
+      "Pour dormir",
+      "Pour courir plus vite"
+    ],
+    "reponse_correcte": "Pour rester hydraté",
+    "explication": "Le corps a besoin d’eau pour fonctionner correctement."
+  },
+  {
+    "id": 207,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un bus transporte 32 personnes. 7 descendent à l’arrêt suivant. Combien reste-t-il de personnes ?",
+    "options": ["21", "24", "25", "26"],
+    "reponse_correcte": "25",
+    "explication": "32 - 7 = 25."
+  },
+  {
+    "id": 208,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Tom ferme les rideaux avant d’aller dormir. Pourquoi ?",
+    "options": [
+      "Pour regarder dehors",
+      "Pour avoir moins de lumière",
+      "Pour ouvrir la fenêtre",
+      "Pour jouer"
+    ],
+    "reponse_correcte": "Pour avoir moins de lumière",
+    "explication": "On ferme les rideaux pour être dans l’obscurité."
+  },
+  {
+    "id": 209,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel moyen de transport roule sur des rails ?",
+    "options": ["Le bateau", "Le train", "Le vélo", "L’avion"],
+    "reponse_correcte": "Le train",
+    "explication": "Les trains roulent sur des rails."
+  },
+  {
+    "id": 210,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quel objet mesure environ 1 mètre ?",
+    "options": [
+      "Une gomme",
+      "Une porte",
+      "Un trombone",
+      "Une fourmi"
+    ],
+    "reponse_correcte": "Une porte",
+    "explication": "Une porte mesure environ 1 à 2 mètres."
+  },
+  {
+    "id": 211,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quelle phrase est correctement écrite ?",
+    "options": [
+      "Les enfant jouent.",
+      "Les enfants jouent.",
+      "Les enfants joue.",
+      "Les enfant joue."
+    ],
+    "reponse_correcte": "Les enfants jouent.",
+    "explication": "Le nom et le verbe sont au pluriel."
+  },
+  {
+    "id": 212,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Que faut-il faire avant de traverser la route ?",
+    "options": [
+      "Courir",
+      "Fermer les yeux",
+      "Regarder à gauche et à droite",
+      "Téléphoner"
+    ],
+    "reponse_correcte": "Regarder à gauche et à droite",
+    "explication": "Il faut vérifier qu’aucune voiture n’arrive."
+  },
+  {
+    "id": 213,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Géométrie",
+    "enonce": "Combien de côtés possède un hexagone ?",
+    "options": ["4", "5", "6", "8"],
+    "reponse_correcte": "6",
+    "explication": "Un hexagone possède 6 côtés."
+  },
+  {
+    "id": 214,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Dans une recette, à quoi servent les ingrédients ?",
+    "options": [
+      "À raconter une histoire",
+      "À préparer un plat",
+      "À mesurer le temps",
+      "À dessiner"
+    ],
+    "reponse_correcte": "À préparer un plat",
+    "explication": "Les ingrédients servent à cuisiner."
+  },
+  {
+    "id": 215,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal hiberne pendant l’hiver ?",
+    "options": ["Le cheval", "L’ours", "Le mouton", "Le lapin"],
+    "reponse_correcte": "L’ours",
+    "explication": "Les ours hibernent pendant l’hiver."
+  },
+  {
+    "id": 216,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Emma possède 24 billes. Elle en donne 9 à son ami. Combien lui reste-t-il de billes ?",
+    "options": ["13", "14", "15", "16"],
+    "reponse_correcte": "15",
+    "explication": "24 - 9 = 15."
+  },
+  {
+    "id": 217,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Nous ... à l’école tous les jours. »",
+    "options": ["va", "allez", "allons", "vont"],
+    "reponse_correcte": "allons",
+    "explication": "Avec « nous », on écrit « allons »."
+  },
+  {
+    "id": 218,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que produit une plante grâce à la lumière du soleil ?",
+    "options": ["Du métal", "De l’oxygène", "Du plastique", "Du sable"],
+    "reponse_correcte": "De l’oxygène",
+    "explication": "Les plantes produisent de l’oxygène grâce à la photosynthèse."
+  },
+  {
+    "id": 219,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 5 - 10 - 20 - 40 - ?",
+    "options": ["45", "60", "70", "80"],
+    "reponse_correcte": "80",
+    "explication": "Chaque nombre est multiplié par 2."
+  },
+  {
+    "id": 220,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Le boulanger sort les pains du four avec des gants. Pourquoi ?",
+    "options": [
+      "Parce qu’il fait froid",
+      "Parce que les pains sont lourds",
+      "Parce que le four est chaud",
+      "Parce qu’il pleut"
+    ],
+    "reponse_correcte": "Parce que le four est chaud",
+    "explication": "Les gants protègent de la chaleur."
+  },
+  {
+    "id": 221,
+    "matiere": "Éveil",
+    "sous_categorie": "Temps",
+    "enonce": "Combien y a-t-il de mois dans une année ?",
+    "options": ["10", "11", "12", "13"],
+    "reponse_correcte": "12",
+    "explication": "Une année compte 12 mois."
+  },
+  {
+    "id": 222,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quel objet est le plus lourd ?",
+    "options": ["Une plume", "Une pomme", "Une voiture", "Un cahier"],
+    "reponse_correcte": "Une voiture",
+    "explication": "Une voiture pèse beaucoup plus lourd."
+  },
+  {
+    "id": 223,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de l’école ?",
+    "options": ["Tableau", "Bateau", "Volcan", "Piscine"],
+    "reponse_correcte": "Tableau",
+    "explication": "Un tableau se trouve dans une classe."
+  },
+  {
+    "id": 224,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel objet utilisait-on autrefois pour écrire ?",
+    "options": ["Une tablette tactile", "Une plume", "Un clavier", "Une imprimante"],
+    "reponse_correcte": "Une plume",
+    "explication": "On écrivait autrefois avec des plumes."
+  },
+  {
+    "id": 225,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une boîte contient 6 rangées de 5 chocolats. Combien y a-t-il de chocolats ?",
+    "options": ["11", "25", "30", "35"],
+    "reponse_correcte": "30",
+    "explication": "6 × 5 = 30."
+  },
+  {
+    "id": 226,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Pourquoi lit-on un mode d’emploi ?",
+    "options": [
+      "Pour cuisiner",
+      "Pour comprendre comment utiliser un objet",
+      "Pour raconter une histoire",
+      "Pour jouer"
+    ],
+    "reponse_correcte": "Pour comprendre comment utiliser un objet",
+    "explication": "Le mode d’emploi explique le fonctionnement."
+  },
+  {
+    "id": 227,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel arbre perd généralement ses feuilles en automne ?",
+    "options": ["Le sapin", "Le chêne", "Le pin", "Le cactus"],
+    "reponse_correcte": "Le chêne",
+    "explication": "Le chêne perd ses feuilles à l’automne."
+  },
+  {
+    "id": 228,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Si une pizza est coupée en 8 parts et que tu en manges 2, quelle fraction as-tu mangée ?",
+    "options": ["1/2", "1/4", "2/3", "3/4"],
+    "reponse_correcte": "1/4",
+    "explication": "2 parts sur 8 = 2/8 = 1/4."
+  },
+  {
+    "id": 229,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["médecin", "medecin", "médeçin", "meddessin"],
+    "reponse_correcte": "médecin",
+    "explication": "Le mot correct est « médecin »."
+  },
+  {
+    "id": 230,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel état prend l’eau quand elle gèle ?",
+    "options": ["Liquide", "Solide", "Gazeux", "Invisible"],
+    "reponse_correcte": "Solide",
+    "explication": "L’eau devient de la glace."
+  },
+  {
+    "id": 231,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 2 - 4 - 8 - 16 - ?",
+    "options": ["18", "24", "30", "32"],
+    "reponse_correcte": "32",
+    "explication": "Chaque nombre est multiplié par 2."
+  },
+  {
+    "id": 232,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Ils ... un film ce soir. »",
+    "options": ["regarde", "regardons", "regardent", "regardes"],
+    "reponse_correcte": "regardent",
+    "explication": "Avec « ils », le verbe prend « -ent »."
+  },
+  {
+    "id": 233,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Dans quel lieu trouve-t-on des avions ?",
+    "options": ["Le port", "La gare", "L’aéroport", "Le garage"],
+    "reponse_correcte": "L’aéroport",
+    "explication": "Les avions décollent et atterrissent à l’aéroport."
+  },
+  {
+    "id": 234,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quel outil utilise-t-on pour mesurer une longueur ?",
+    "options": ["Une balance", "Une règle", "Un thermomètre", "Une horloge"],
+    "reponse_correcte": "Une règle",
+    "explication": "Une règle sert à mesurer des longueurs."
+  },
+  {
+    "id": 235,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Sarah souffle les bougies sur un gâteau. Que fête-t-elle probablement ?",
+    "options": ["Noël", "Son anniversaire", "La rentrée", "Une victoire sportive"],
+    "reponse_correcte": "Son anniversaire",
+    "explication": "On souffle des bougies lors d’un anniversaire."
+  },
+  {
+    "id": 236,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi trie-t-on les déchets ?",
+    "options": [
+      "Pour les mélanger",
+      "Pour recycler",
+      "Pour les cacher",
+      "Pour les brûler"
+    ],
+    "reponse_correcte": "Pour recycler",
+    "explication": "Le tri permet le recyclage."
+  },
+  {
+    "id": 237,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une classe compte 18 filles et 12 garçons. Combien y a-t-il d’élèves ?",
+    "options": ["20", "25", "30", "32"],
+    "reponse_correcte": "30",
+    "explication": "18 + 12 = 30."
+  },
+  {
+    "id": 238,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical du jardin ?",
+    "options": ["Fleur", "Clavier", "Route", "Téléphone"],
+    "reponse_correcte": "Fleur",
+    "explication": "Une fleur pousse dans un jardin."
+  },
+  {
+    "id": 239,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit principalement dans l’eau ?",
+    "options": ["Le cheval", "Le dauphin", "Le chien", "Le lapin"],
+    "reponse_correcte": "Le dauphin",
+    "explication": "Le dauphin vit dans la mer."
+  },
+  {
+    "id": 240,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Géométrie",
+    "enonce": "Combien de sommets possède un cube ?",
+    "options": ["4", "6", "8", "12"],
+    "reponse_correcte": "8",
+    "explication": "Un cube possède 8 sommets."
+  },
+  {
+    "id": 241,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "À quoi sert un dictionnaire ?",
+    "options": [
+      "À cuisiner",
+      "À chercher le sens des mots",
+      "À dessiner",
+      "À jouer"
+    ],
+    "reponse_correcte": "À chercher le sens des mots",
+    "explication": "Le dictionnaire explique les mots."
+  },
+  {
+    "id": 242,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "De quoi les humains ont-ils besoin pour respirer ?",
+    "options": ["Du sable", "De l’oxygène", "Du plastique", "Du pétrole"],
+    "reponse_correcte": "De l’oxygène",
+    "explication": "Les humains respirent grâce à l’oxygène."
+  },
+  {
+    "id": 243,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 100 - 90 - 80 - 70 - ?",
+    "options": ["50", "55", "60", "65"],
+    "reponse_correcte": "60",
+    "explication": "On retire 10 à chaque fois."
+  },
+  {
+    "id": 244,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["papillon", "papion", "papillonn", "papillont"],
+    "reponse_correcte": "papillon",
+    "explication": "Le mot correct est « papillon »."
+  },
+  {
+    "id": 245,
+    "matiere": "Éveil",
+    "sous_categorie": "Temps",
+    "enonce": "Combien y a-t-il de jours dans une semaine ?",
+    "options": ["5", "6", "7", "8"],
+    "reponse_correcte": "7",
+    "explication": "Une semaine compte 7 jours."
+  },
+  {
+    "id": 246,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un paquet contient 10 biscuits. Léa mange 3 biscuits. Combien en reste-t-il ?",
+    "options": ["5", "6", "7", "8"],
+    "reponse_correcte": "7",
+    "explication": "10 - 3 = 7."
+  },
+  {
+    "id": 247,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Tu ... très vite. »",
+    "options": ["court", "cours", "courons", "courent"],
+    "reponse_correcte": "cours",
+    "explication": "Avec « tu », on écrit « cours »."
+  },
+  {
+    "id": 248,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel lieu est destiné aux livres ?",
+    "options": ["Le cinéma", "La bibliothèque", "Le stade", "La piscine"],
+    "reponse_correcte": "La bibliothèque",
+    "explication": "Les livres sont rangés dans une bibliothèque."
+  },
+  {
+    "id": 249,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quel instrument sert à mesurer la température ?",
+    "options": ["Une règle", "Une balance", "Un thermomètre", "Une horloge"],
+    "reponse_correcte": "Un thermomètre",
+    "explication": "Le thermomètre mesure la température."
+  },
+  {
+    "id": 250,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Lucas met de la crème solaire avant d’aller à la plage. Pourquoi ?",
+    "options": [
+      "Pour avoir froid",
+      "Pour protéger sa peau du soleil",
+      "Pour nager plus vite",
+      "Pour faire sécher le sable"
+    ],
+    "reponse_correcte": "Pour protéger sa peau du soleil",
+    "explication": "La crème solaire protège la peau contre les rayons du soleil."
+  },
+
+  {
+    "id": 251,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un cinéma vend 45 places pour la séance du matin et 38 pour celle de l’après-midi. Combien de places ont été vendues au total ?",
+    "options": ["73", "78", "83", "93"],
+    "reponse_correcte": "83",
+    "explication": "45 + 38 = 83."
+  },
+  {
+    "id": 252,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Camille ouvre son cahier et prend un stylo. Que va-t-elle probablement faire ?",
+    "options": ["Dormir", "Écrire", "Manger", "Courir"],
+    "reponse_correcte": "Écrire",
+    "explication": "On utilise un cahier et un stylo pour écrire."
+  },
+  {
+    "id": 253,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal pond des œufs ?",
+    "options": ["Le cheval", "La poule", "Le chien", "Le chat"],
+    "reponse_correcte": "La poule",
+    "explication": "Les poules pondent des œufs."
+  },
+  {
+    "id": 254,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 1 - 3 - 5 - 7 - ?",
+    "options": ["8", "9", "10", "11"],
+    "reponse_correcte": "9",
+    "explication": "On ajoute 2 à chaque fois."
+  },
+  {
+    "id": 255,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical du sport ?",
+    "options": ["Ballon", "Fourchette", "Nuage", "Rideau"],
+    "reponse_correcte": "Ballon",
+    "explication": "Le ballon est utilisé dans de nombreux sports."
+  },
+  {
+    "id": 256,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que deviennent les feuilles des arbres en automne ?",
+    "options": [
+      "Elles deviennent bleues",
+      "Elles tombent",
+      "Elles grandissent",
+      "Elles disparaissent"
+    ],
+    "reponse_correcte": "Elles tombent",
+    "explication": "Les arbres perdent souvent leurs feuilles en automne."
+  },
+  {
+    "id": 257,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quelle unité utilise-t-on pour mesurer une masse ?",
+    "options": ["Le litre", "Le kilogramme", "Le mètre", "La minute"],
+    "reponse_correcte": "Le kilogramme",
+    "explication": "Le kilogramme mesure la masse."
+  },
+  {
+    "id": 258,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["éléphant", "éléffant", "elephant", "éléphand"],
+    "reponse_correcte": "éléphant",
+    "explication": "Le mot correct est « éléphant »."
+  },
+  {
+    "id": 259,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel lieu permet d’emprunter des livres ?",
+    "options": ["Le stade", "La bibliothèque", "Le cinéma", "Le garage"],
+    "reponse_correcte": "La bibliothèque",
+    "explication": "On emprunte des livres à la bibliothèque."
+  },
+  {
+    "id": 260,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente la moitié d’un gâteau ?",
+    "options": ["1/2", "1/3", "1/4", "2/3"],
+    "reponse_correcte": "1/2",
+    "explication": "La moitié correspond à 1/2."
+  },
+  {
+    "id": 261,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Elles ... dans le jardin. »",
+    "options": ["joue", "jouent", "jouons", "joues"],
+    "reponse_correcte": "jouent",
+    "explication": "Avec « elles », on écrit « jouent »."
+  },
+  {
+    "id": 262,
+    "matiere": "Éveil",
+    "sous_categorie": "Temps",
+    "enonce": "Combien y a-t-il d’heures dans une journée ?",
+    "options": ["12", "18", "24", "48"],
+    "reponse_correcte": "24",
+    "explication": "Une journée dure 24 heures."
+  },
+  {
+    "id": 263,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une boîte contient 24 crayons. 6 élèves prennent chacun 2 crayons. Combien reste-t-il de crayons ?",
+    "options": ["10", "12", "14", "16"],
+    "reponse_correcte": "12",
+    "explication": "6 × 2 = 12 crayons pris, donc 24 - 12 = 12."
+  },
+  {
+    "id": 264,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Pourquoi lit-on une carte routière ?",
+    "options": [
+      "Pour cuisiner",
+      "Pour trouver son chemin",
+      "Pour apprendre une poésie",
+      "Pour jouer"
+    ],
+    "reponse_correcte": "Pour trouver son chemin",
+    "explication": "Une carte routière sert à se déplacer."
+  },
+  {
+    "id": 265,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Que faut-il faire après avoir utilisé une poubelle publique ?",
+    "options": [
+      "La renverser",
+      "Laisser les déchets au sol",
+      "Refermer le couvercle",
+      "Courir"
+    ],
+    "reponse_correcte": "Refermer le couvercle",
+    "explication": "Cela garde l’endroit propre."
+  },
+  {
+    "id": 266,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Géométrie",
+    "enonce": "Combien de côtés possède un pentagone ?",
+    "options": ["4", "5", "6", "8"],
+    "reponse_correcte": "5",
+    "explication": "Un pentagone possède 5 côtés."
+  },
+  {
+    "id": 267,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Noah met un réveil avant de dormir. Pourquoi ?",
+    "options": [
+      "Pour jouer",
+      "Pour se réveiller à l’heure",
+      "Pour écouter de la musique",
+      "Pour cuisiner"
+    ],
+    "reponse_correcte": "Pour se réveiller à l’heure",
+    "explication": "Le réveil sert à se lever à une heure précise."
+  },
+  {
+    "id": 268,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel gaz respirons-nous principalement ?",
+    "options": ["L’oxygène", "Le sable", "La vapeur", "Le pétrole"],
+    "reponse_correcte": "L’oxygène",
+    "explication": "Les humains respirent de l’oxygène."
+  },
+  {
+    "id": 269,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 50 - 45 - 40 - 35 - ?",
+    "options": ["20", "25", "30", "32"],
+    "reponse_correcte": "30",
+    "explication": "On retire 5 à chaque fois."
+  },
+  {
+    "id": 270,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["chocolat", "chocola", "choccolat", "chocollat"],
+    "reponse_correcte": "chocolat",
+    "explication": "Le mot correct est « chocolat »."
+  },
+  {
+    "id": 271,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit dans une ruche ?",
+    "options": ["La fourmi", "L’abeille", "Le moustique", "Le papillon"],
+    "reponse_correcte": "L’abeille",
+    "explication": "Les abeilles vivent dans des ruches."
+  },
+  {
+    "id": 272,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quelle unité utilise-t-on pour mesurer le temps ?",
+    "options": ["Le litre", "Le kilogramme", "La minute", "Le mètre"],
+    "reponse_correcte": "La minute",
+    "explication": "La minute mesure le temps."
+  },
+  {
+    "id": 273,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la mer ?",
+    "options": ["Vague", "Forêt", "Montagne", "Route"],
+    "reponse_correcte": "Vague",
+    "explication": "Une vague se trouve dans la mer."
+  },
+  {
+    "id": 274,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel moyen de transport existait avant les voitures ?",
+    "options": [
+      "La trottinette électrique",
+      "La calèche",
+      "Le métro",
+      "L’avion"
+    ],
+    "reponse_correcte": "La calèche",
+    "explication": "Les calèches étaient utilisées avant les voitures."
+  },
+  {
+    "id": 275,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une équipe marque 14 points en première mi-temps et 11 points en deuxième mi-temps. Quel est le score total ?",
+    "options": ["21", "24", "25", "26"],
+    "reponse_correcte": "25",
+    "explication": "14 + 11 = 25."
+  },
+  {
+    "id": 276,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Je ... mes devoirs après l’école. »",
+    "options": ["fait", "fais", "faisons", "font"],
+    "reponse_correcte": "fais",
+    "explication": "Avec « je », on écrit « fais »."
+  },
+  {
+    "id": 277,
+    "matiere": "Éveil",
+    "sous_categorie": "Temps",
+    "enonce": "Quel mois vient juste après avril ?",
+    "options": ["Mars", "Mai", "Juin", "Juillet"],
+    "reponse_correcte": "Mai",
+    "explication": "Mai suit le mois d’avril."
+  },
+  {
+    "id": 278,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Géométrie",
+    "enonce": "Quel solide ressemble à une boîte à chaussures ?",
+    "options": ["Une sphère", "Un cube", "Un pavé droit", "Un cône"],
+    "reponse_correcte": "Un pavé droit",
+    "explication": "Une boîte à chaussures est un pavé droit."
+  },
+  {
+    "id": 279,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Pourquoi lit-on un journal ?",
+    "options": [
+      "Pour connaître les actualités",
+      "Pour cuisiner",
+      "Pour faire du sport",
+      "Pour dormir"
+    ],
+    "reponse_correcte": "Pour connaître les actualités",
+    "explication": "Le journal informe sur les nouvelles."
+  },
+  {
+    "id": 280,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que devient l’eau lorsqu’elle bout ?",
+    "options": ["Du sable", "De la glace", "De la vapeur", "Du métal"],
+    "reponse_correcte": "De la vapeur",
+    "explication": "L’eau chaude se transforme en vapeur."
+  },
+  {
+    "id": 281,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Si un gâteau est partagé en 4 parts égales et que tu en manges 3, quelle fraction as-tu mangée ?",
+    "options": ["1/4", "2/4", "3/4", "4/4"],
+    "reponse_correcte": "3/4",
+    "explication": "3 parts sur 4 représentent 3/4."
+  },
+  {
+    "id": 282,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Lina prend un parapluie avant de sortir. Que peut-on en déduire ?",
+    "options": [
+      "Il fait très chaud",
+      "Il pleut",
+      "Il neige",
+      "Il y a du soleil"
+    ],
+    "reponse_correcte": "Il pleut",
+    "explication": "On utilise un parapluie quand il pleut."
+  },
+  {
+    "id": 283,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il respecter les passages pour piétons ?",
+    "options": [
+      "Pour aller plus vite",
+      "Pour la sécurité",
+      "Pour jouer",
+      "Pour courir"
+    ],
+    "reponse_correcte": "Pour la sécurité",
+    "explication": "Les passages piétons permettent de traverser en sécurité."
+  },
+  {
+    "id": 284,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 2 - 5 - 8 - 11 - ?",
+    "options": ["12", "13", "14", "15"],
+    "reponse_correcte": "14",
+    "explication": "On ajoute 3 à chaque fois."
+  },
+  {
+    "id": 285,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["ordinateur", "ordinnateur", "ordinnatteur", "ordinateurr"],
+    "reponse_correcte": "ordinateur",
+    "explication": "Le mot correct est « ordinateur »."
+  },
+  {
+    "id": 286,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal est un insecte ?",
+    "options": ["Le papillon", "Le cheval", "Le dauphin", "Le lapin"],
+    "reponse_correcte": "Le papillon",
+    "explication": "Le papillon est un insecte."
+  },
+  {
+    "id": 287,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quelle unité utilise-t-on pour mesurer une longueur ?",
+    "options": ["Le litre", "Le gramme", "Le mètre", "La seconde"],
+    "reponse_correcte": "Le mètre",
+    "explication": "Le mètre mesure les longueurs."
+  },
+  {
+    "id": 288,
+    "matiere": "Français",
+    "sous_categorie": "Conjugaison",
+    "enonce": "Complète la phrase : « Vous ... très bien. »",
+    "options": ["chantes", "chantons", "chantez", "chantent"],
+    "reponse_correcte": "chantez",
+    "explication": "Avec « vous », on écrit « chantez »."
+  },
+  {
+    "id": 289,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel lieu accueille les bateaux ?",
+    "options": ["La gare", "Le port", "L’aéroport", "Le parking"],
+    "reponse_correcte": "Le port",
+    "explication": "Les bateaux accostent dans un port."
+  },
+  {
+    "id": 290,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un livre coûte 12 €. Hugo achète 2 livres. Combien paie-t-il ?",
+    "options": ["12 €", "18 €", "24 €", "36 €"],
+    "reponse_correcte": "24 €",
+    "explication": "2 × 12 € = 24 €."
+  },
+  {
+    "id": 291,
+    "matiere": "Français",
+    "sous_categorie": "Lecture",
+    "enonce": "Pourquoi utilise-t-on un calendrier ?",
+    "options": [
+      "Pour cuisiner",
+      "Pour connaître les dates",
+      "Pour jouer",
+      "Pour dessiner"
+    ],
+    "reponse_correcte": "Pour connaître les dates",
+    "explication": "Le calendrier indique les jours et les mois."
+  },
+  {
+    "id": 292,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe permet de voir ?",
+    "options": ["Les oreilles", "Le nez", "Les yeux", "Les mains"],
+    "reponse_correcte": "Les yeux",
+    "explication": "Les yeux servent à voir."
+  },
+  {
+    "id": 293,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Géométrie",
+    "enonce": "Combien de côtés possède un triangle ?",
+    "options": ["2", "3", "4", "5"],
+    "reponse_correcte": "3",
+    "explication": "Un triangle possède 3 côtés."
+  },
+  {
+    "id": 294,
+    "matiere": "Français",
+    "sous_categorie": "Vocabulaire",
+    "enonce": "Quel mot appartient au champ lexical de la cuisine ?",
+    "options": ["Casserole", "Clavier", "Camion", "Volcan"],
+    "reponse_correcte": "Casserole",
+    "explication": "Une casserole sert à cuisiner."
+  },
+  {
+    "id": 295,
+    "matiere": "Éveil",
+    "sous_categorie": "Temps",
+    "enonce": "Quelle saison vient après l’été ?",
+    "options": ["Le printemps", "L’hiver", "L’automne", "La mousson"],
+    "reponse_correcte": "L’automne",
+    "explication": "L’automne suit l’été."
+  },
+  {
+    "id": 296,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Logique",
+    "enonce": "Quelle suite est correcte ? 100 - 80 - 60 - 40 - ?",
+    "options": ["10", "15", "20", "25"],
+    "reponse_correcte": "20",
+    "explication": "On retire 20 à chaque fois."
+  },
+  {
+    "id": 297,
+    "matiere": "Français",
+    "sous_categorie": "Compréhension",
+    "enonce": "Pourquoi met-on des aliments au réfrigérateur ?",
+    "options": [
+      "Pour les chauffer",
+      "Pour les conserver au frais",
+      "Pour les peindre",
+      "Pour les sécher"
+    ],
+    "reponse_correcte": "Pour les conserver au frais",
+    "explication": "Le réfrigérateur garde les aliments frais."
+  },
+  {
+    "id": 298,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit principalement dans le désert ?",
+    "options": ["Le pingouin", "Le chameau", "Le dauphin", "Le castor"],
+    "reponse_correcte": "Le chameau",
+    "explication": "Le chameau est adapté au désert."
+  },
+  {
+    "id": 299,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Mesures",
+    "enonce": "Quelle unité utilise-t-on pour mesurer la capacité d’une bouteille ?",
+    "options": ["Le litre", "Le kilogramme", "Le mètre", "La minute"],
+    "reponse_correcte": "Le litre",
+    "explication": "Le litre mesure les capacités."
+  },
+  {
+    "id": 300,
+    "matiere": "Français",
+    "sous_categorie": "Orthographe",
+    "enonce": "Quel mot est correctement écrit ?",
+    "options": ["montagne", "monttagne", "montaigne", "montagnee"],
+    "reponse_correcte": "montagne",
+    "explication": "Le mot correct est « montagne »."
+  },
+
+  {
+    "id": 301,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une tarte est coupée en 8 parts. Julie mange 4 parts. Quelle fraction de la tarte a-t-elle mangée ?",
+    "options": ["1/8", "2/8", "4/8", "6/8"],
+    "reponse_correcte": "4/8",
+    "explication": "Julie a mangé 4 parts sur 8."
+  },
+  {
+    "id": 302,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un magasin vend 5 cahiers à 3 € chacun. Combien coûtent les 5 cahiers ?",
+    "options": ["8 €", "10 €", "15 €", "18 €"],
+    "reponse_correcte": "15 €",
+    "explication": "5 × 3 € = 15 €."
+  },
+  {
+    "id": 303,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 3 parts sur 6 ?",
+    "options": ["1/6", "2/6", "3/6", "5/6"],
+    "reponse_correcte": "3/6",
+    "explication": "3 parts sur 6 représentent 3/6."
+  },
+  {
+    "id": 304,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Lina possède 24 bonbons. Elle en donne 9 à sa sœur. Combien lui reste-t-il de bonbons ?",
+    "options": ["13", "14", "15", "16"],
+    "reponse_correcte": "15",
+    "explication": "24 - 9 = 15."
+  },
+  {
+    "id": 305,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une pizza est coupée en 4 parts égales. Tom mange 1 part. Quelle fraction reste-t-il ?",
+    "options": ["1/4", "2/4", "3/4", "4/4"],
+    "reponse_correcte": "3/4",
+    "explication": "4/4 - 1/4 = 3/4."
+  },
+  {
+    "id": 306,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un car transporte 48 passagers. 13 descendent à un arrêt. Combien reste-t-il de passagers ?",
+    "options": ["33", "34", "35", "36"],
+    "reponse_correcte": "35",
+    "explication": "48 - 13 = 35."
+  },
+  {
+    "id": 307,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction correspond à la moitié ?",
+    "options": ["1/2", "1/3", "1/4", "2/3"],
+    "reponse_correcte": "1/2",
+    "explication": "La moitié correspond à 1/2."
+  },
+  {
+    "id": 308,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un boulanger prépare 7 plateaux contenant chacun 6 croissants. Combien de croissants a-t-il préparés ?",
+    "options": ["36", "40", "42", "48"],
+    "reponse_correcte": "42",
+    "explication": "7 × 6 = 42."
+  },
+  {
+    "id": 309,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Dans une boîte de 10 chocolats, Emma en mange 2. Quelle fraction des chocolats a-t-elle mangée ?",
+    "options": ["1/10", "2/10", "5/10", "8/10"],
+    "reponse_correcte": "2/10",
+    "explication": "Emma a mangé 2 chocolats sur 10."
+  },
+  {
+    "id": 310,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Lucas lit 18 pages lundi et 22 pages mardi. Combien de pages a-t-il lues en tout ?",
+    "options": ["30", "35", "40", "45"],
+    "reponse_correcte": "40",
+    "explication": "18 + 22 = 40."
+  },
+  {
+    "id": 311,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 5 parts sur 8 ?",
+    "options": ["3/8", "4/8", "5/8", "6/8"],
+    "reponse_correcte": "5/8",
+    "explication": "5 parts sur 8 représentent 5/8."
+  },
+  {
+    "id": 312,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une boîte contient 36 billes. Hugo partage les billes également entre 4 amis. Combien chaque ami reçoit-il ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "36 ÷ 4 = 9."
+  },
+  {
+    "id": 313,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une tablette de chocolat comporte 12 carrés. Sarah mange 6 carrés. Quelle fraction a-t-elle mangée ?",
+    "options": ["3/12", "4/12", "5/12", "6/12"],
+    "reponse_correcte": "6/12",
+    "explication": "6 carrés sur 12 représentent 6/12."
+  },
+  {
+    "id": 314,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une classe compte 14 filles et 11 garçons. Combien y a-t-il d’élèves dans la classe ?",
+    "options": ["23", "24", "25", "26"],
+    "reponse_correcte": "25",
+    "explication": "14 + 11 = 25."
+  },
+  {
+    "id": 315,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 1 part sur 5 ?",
+    "options": ["1/2", "1/3", "1/4", "1/5"],
+    "reponse_correcte": "1/5",
+    "explication": "1 part sur 5 correspond à 1/5."
+  },
+  {
+    "id": 316,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Nathan achète 3 jeux vidéo à 20 € chacun. Combien dépense-t-il ?",
+    "options": ["40 €", "50 €", "60 €", "70 €"],
+    "reponse_correcte": "60 €",
+    "explication": "3 × 20 € = 60 €."
+  },
+  {
+    "id": 317,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Un gâteau est coupé en 6 parts égales. Léa mange 2 parts. Quelle fraction reste-t-il ?",
+    "options": ["2/6", "3/6", "4/6", "5/6"],
+    "reponse_correcte": "4/6",
+    "explication": "6/6 - 2/6 = 4/6."
+  },
+  {
+    "id": 318,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un fermier possède 28 poules et 15 canards. Combien d’animaux possède-t-il en tout ?",
+    "options": ["33", "38", "43", "48"],
+    "reponse_correcte": "43",
+    "explication": "28 + 15 = 43."
+  },
+  {
+    "id": 319,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 2 parts sur 3 ?",
+    "options": ["1/3", "2/3", "2/5", "3/5"],
+    "reponse_correcte": "2/3",
+    "explication": "2 parts sur 3 représentent 2/3."
+  },
+  {
+    "id": 320,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un train parcourt 120 km le matin et 80 km l’après-midi. Quelle distance totale parcourt-il ?",
+    "options": ["180 km", "190 km", "200 km", "220 km"],
+    "reponse_correcte": "200 km",
+    "explication": "120 + 80 = 200 km."
+  },
+  {
+    "id": 321,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Dans une classe de 20 élèves, 5 portent des lunettes. Quelle fraction des élèves porte des lunettes ?",
+    "options": ["1/2", "1/3", "1/4", "1/5"],
+    "reponse_correcte": "1/4",
+    "explication": "5/20 = 1/4."
+  },
+  {
+    "id": 322,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une librairie reçoit 56 livres répartis dans 7 cartons identiques. Combien y a-t-il de livres par carton ?",
+    "options": ["6", "7", "8", "9"],
+    "reponse_correcte": "8",
+    "explication": "56 ÷ 7 = 8."
+  },
+  {
+    "id": 323,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une bouteille contient 1 litre d’eau. Paul boit la moitié. Combien reste-t-il ?",
+    "options": ["1/4 litre", "1/2 litre", "3/4 litre", "1 litre"],
+    "reponse_correcte": "1/2 litre",
+    "explication": "S’il boit la moitié, il reste l’autre moitié."
+  },
+  {
+    "id": 324,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un stade contient 500 places. 387 places sont occupées. Combien reste-t-il de places libres ?",
+    "options": ["103", "113", "123", "133"],
+    "reponse_correcte": "113",
+    "explication": "500 - 387 = 113."
+  },
+  {
+    "id": 325,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 7 parts sur 10 ?",
+    "options": ["5/10", "6/10", "7/10", "8/10"],
+    "reponse_correcte": "7/10",
+    "explication": "7 parts sur 10 représentent 7/10."
+  },
+  {
+    "id": 326,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une école organise 9 équipes de 11 élèves. Combien d’élèves participent ?",
+    "options": ["88", "89", "99", "109"],
+    "reponse_correcte": "99",
+    "explication": "9 × 11 = 99."
+  },
+  {
+    "id": 327,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une corde est coupée en 4 morceaux égaux. Quel morceau représente un quart ?",
+    "options": ["1/2", "1/3", "1/4", "1/5"],
+    "reponse_correcte": "1/4",
+    "explication": "Un quart correspond à 1/4."
+  },
+  {
+    "id": 328,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Mia possède 72 autocollants. Elle les range dans 8 albums identiques. Combien place-t-elle d’autocollants par album ?",
+    "options": ["7", "8", "9", "10"],
+    "reponse_correcte": "9",
+    "explication": "72 ÷ 8 = 9."
+  },
+  {
+    "id": 329,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 4 parts sur 5 ?",
+    "options": ["2/5", "3/5", "4/5", "5/5"],
+    "reponse_correcte": "4/5",
+    "explication": "4 parts sur 5 représentent 4/5."
+  },
+  {
+    "id": 330,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un jardinier plante 15 fleurs rouges et 18 fleurs jaunes. Combien de fleurs plante-t-il en tout ?",
+    "options": ["31", "32", "33", "34"],
+    "reponse_correcte": "33",
+    "explication": "15 + 18 = 33."
+  },
+  {
+    "id": 331,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une barre chocolatée comporte 8 morceaux. Tom mange 6 morceaux. Quelle fraction a-t-il mangée ?",
+    "options": ["4/8", "5/8", "6/8", "7/8"],
+    "reponse_correcte": "6/8",
+    "explication": "Tom a mangé 6 morceaux sur 8."
+  },
+  {
+    "id": 332,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une piscine accueille 120 personnes. 87 personnes sont déjà présentes. Combien de places restent disponibles ?",
+    "options": ["23", "33", "43", "53"],
+    "reponse_correcte": "33",
+    "explication": "120 - 87 = 33."
+  },
+  {
+    "id": 333,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 2 parts sur 8 ?",
+    "options": ["1/2", "1/4", "2/3", "3/4"],
+    "reponse_correcte": "1/4",
+    "explication": "2/8 simplifié donne 1/4."
+  },
+  {
+    "id": 334,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un cinéma possède 14 rangées de 20 sièges. Combien y a-t-il de sièges ?",
+    "options": ["240", "260", "280", "300"],
+    "reponse_correcte": "280",
+    "explication": "14 × 20 = 280."
+  },
+  {
+    "id": 335,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Dans une classe, 10 élèves sur 20 aiment les mathématiques. Quelle fraction cela représente-t-il ?",
+    "options": ["1/4", "1/3", "1/2", "3/4"],
+    "reponse_correcte": "1/2",
+    "explication": "10/20 = 1/2."
+  },
+  {
+    "id": 336,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un marchand vend 9 sacs contenant chacun 12 pommes. Combien de pommes vend-il ?",
+    "options": ["98", "108", "118", "128"],
+    "reponse_correcte": "108",
+    "explication": "9 × 12 = 108."
+  },
+  {
+    "id": 337,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une tarte est coupée en 12 parts. Emma mange 3 parts. Quelle fraction de la tarte reste-t-il ?",
+    "options": ["3/12", "6/12", "9/12", "12/12"],
+    "reponse_correcte": "9/12",
+    "explication": "12/12 - 3/12 = 9/12."
+  },
+  {
+    "id": 338,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une classe récolte 84 € pour une sortie. Chaque élève donne 7 €. Combien d’élèves ont participé ?",
+    "options": ["10", "11", "12", "13"],
+    "reponse_correcte": "12",
+    "explication": "84 ÷ 7 = 12."
+  },
+  {
+    "id": 339,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 8 parts sur 10 ?",
+    "options": ["6/10", "7/10", "8/10", "9/10"],
+    "reponse_correcte": "8/10",
+    "explication": "8 parts sur 10 représentent 8/10."
+  },
+  {
+    "id": 340,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Léo court 3 km lundi et 5 km mardi. Quelle distance parcourt-il en tout ?",
+    "options": ["6 km", "7 km", "8 km", "9 km"],
+    "reponse_correcte": "8 km",
+    "explication": "3 + 5 = 8 km."
+  },
+  {
+    "id": 341,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une bouteille est remplie aux 3/4. Quelle fraction manque-t-il pour la remplir complètement ?",
+    "options": ["1/2", "1/3", "1/4", "2/4"],
+    "reponse_correcte": "1/4",
+    "explication": "4/4 - 3/4 = 1/4."
+  },
+  {
+    "id": 342,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un parking contient 250 places. 175 voitures sont garées. Combien de places sont encore libres ?",
+    "options": ["65", "70", "75", "80"],
+    "reponse_correcte": "75",
+    "explication": "250 - 175 = 75."
+  },
+  {
+    "id": 343,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 9 parts sur 12 ?",
+    "options": ["6/12", "7/12", "8/12", "9/12"],
+    "reponse_correcte": "9/12",
+    "explication": "9 parts sur 12 représentent 9/12."
+  },
+  {
+    "id": 344,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un professeur distribue 48 feuilles à 6 groupes de manière égale. Combien de feuilles reçoit chaque groupe ?",
+    "options": ["6", "7", "8", "9"],
+    "reponse_correcte": "8",
+    "explication": "48 ÷ 6 = 8."
+  },
+  {
+    "id": 345,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Dans une boîte de 16 biscuits, 8 sont au chocolat. Quelle fraction des biscuits est au chocolat ?",
+    "options": ["1/4", "1/2", "3/4", "4/4"],
+    "reponse_correcte": "1/2",
+    "explication": "8/16 = 1/2."
+  },
+  {
+    "id": 346,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une librairie vend 25 livres le matin et 37 l’après-midi. Combien de livres vend-elle dans la journée ?",
+    "options": ["52", "62", "72", "82"],
+    "reponse_correcte": "62",
+    "explication": "25 + 37 = 62."
+  },
+  {
+    "id": 347,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Quelle fraction représente 1 part sur 8 ?",
+    "options": ["1/8", "1/6", "1/4", "1/2"],
+    "reponse_correcte": "1/8",
+    "explication": "1 part sur 8 correspond à 1/8."
+  },
+  {
+    "id": 348,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Un agriculteur récolte 135 pommes dans un verger et 89 dans un autre. Combien récolte-t-il de pommes au total ?",
+    "options": ["214", "224", "234", "244"],
+    "reponse_correcte": "224",
+    "explication": "135 + 89 = 224."
+  },
+  {
+    "id": 349,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Fractions",
+    "enonce": "Une pizza est découpée en 10 parts. 7 parts ont été mangées. Quelle fraction reste-t-il ?",
+    "options": ["1/10", "2/10", "3/10", "4/10"],
+    "reponse_correcte": "3/10",
+    "explication": "10/10 - 7/10 = 3/10."
+  },
+  {
+    "id": 350,
+    "matiere": "Mathématiques",
+    "sous_categorie": "Problèmes",
+    "enonce": "Une école organise 8 excursions avec 25 élèves chacune. Combien d’élèves participent en tout ?",
+    "options": ["180", "190", "200", "210"],
+    "reponse_correcte": "200",
+    "explication": "8 × 25 = 200."
+  },
+  {
+    "id": 351,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel moyen de communication utilisait-on avant le téléphone portable ?",
+    "options": ["Le pigeon voyageur", "Le drone", "Le SMS", "Le GPS"],
+    "reponse_correcte": "Le pigeon voyageur",
+    "explication": "Avant les technologies modernes, on utilisait notamment des pigeons voyageurs pour transmettre des messages."
+  },
+  {
+    "id": 352,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel continent abrite la Belgique ?",
+    "options": ["L’Afrique", "L’Europe", "L’Asie", "L’Amérique"],
+    "reponse_correcte": "L’Europe",
+    "explication": "La Belgique se situe en Europe."
+  },
+  {
+    "id": 353,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe permet de respirer ?",
+    "options": ["Le cœur", "Les poumons", "Le foie", "L’estomac"],
+    "reponse_correcte": "Les poumons",
+    "explication": "Les poumons servent à respirer."
+  },
+  {
+    "id": 354,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment s’appelle la période où les humains vivaient principalement dans des châteaux forts ?",
+    "options": ["La Préhistoire", "Le Moyen Âge", "La Renaissance", "Les Temps modernes"],
+    "reponse_correcte": "Le Moyen Âge",
+    "explication": "Les châteaux forts sont caractéristiques du Moyen Âge."
+  },
+  {
+    "id": 355,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi recycle-t-on les déchets ?",
+    "options": [
+      "Pour polluer davantage",
+      "Pour protéger l’environnement",
+      "Pour remplir les rues",
+      "Pour gaspiller"
+    ],
+    "reponse_correcte": "Pour protéger l’environnement",
+    "explication": "Le recyclage réduit les déchets et protège la planète."
+  },
+  {
+    "id": 356,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel objet utilisait-on autrefois pour écrire avant le stylo ?",
+    "options": ["Une plume", "Une souris", "Une tablette", "Un clavier"],
+    "reponse_correcte": "Une plume",
+    "explication": "Avant le stylo, on écrivait souvent avec une plume."
+  },
+  {
+    "id": 357,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel arbre produit des glands ?",
+    "options": ["Le sapin", "Le chêne", "Le pommier", "Le bouleau"],
+    "reponse_correcte": "Le chêne",
+    "explication": "Les glands sont les fruits du chêne."
+  },
+  {
+    "id": 358,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel est le plus grand océan du monde ?",
+    "options": ["L’océan Indien", "L’océan Atlantique", "L’océan Pacifique", "L’océan Arctique"],
+    "reponse_correcte": "L’océan Pacifique",
+    "explication": "L’océan Pacifique est le plus vaste."
+  },
+  {
+    "id": 359,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que produit une plante grâce à la lumière du soleil ?",
+    "options": ["Du plastique", "De la nourriture", "Du métal", "Du pétrole"],
+    "reponse_correcte": "De la nourriture",
+    "explication": "Les plantes fabriquent leur nourriture grâce à la photosynthèse."
+  },
+  {
+    "id": 360,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les hommes qui étudiaient les étoiles dans l’Antiquité ?",
+    "options": ["Les astronomes", "Les pilotes", "Les chevaliers", "Les pirates"],
+    "reponse_correcte": "Les astronomes",
+    "explication": "Les astronomes observent les étoiles et les planètes."
+  },
+  {
+    "id": 361,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Que faut-il faire avant de traverser la route ?",
+    "options": [
+      "Courir immédiatement",
+      "Regarder à gauche et à droite",
+      "Fermer les yeux",
+      "Sauter"
+    ],
+    "reponse_correcte": "Regarder à gauche et à droite",
+    "explication": "Il faut vérifier que la route est sûre avant de traverser."
+  },
+  {
+    "id": 362,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple construisait des pyramides ?",
+    "options": ["Les Romains", "Les Vikings", "Les Égyptiens", "Les Gaulois"],
+    "reponse_correcte": "Les Égyptiens",
+    "explication": "Les pyramides sont célèbres en Égypte."
+  },
+  {
+    "id": 363,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal hiberne pendant l’hiver ?",
+    "options": ["Le lion", "L’ours", "Le cheval", "Le dauphin"],
+    "reponse_correcte": "L’ours",
+    "explication": "L’ours peut hiberner durant l’hiver."
+  },
+  {
+    "id": 364,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel état prend l’eau lorsqu’elle gèle ?",
+    "options": ["Liquide", "Gazeux", "Solide", "Invisible"],
+    "reponse_correcte": "Solide",
+    "explication": "L’eau gelée devient de la glace, un état solide."
+  },
+  {
+    "id": 365,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment se déplaçaient principalement les chevaliers ?",
+    "options": ["À cheval", "En voiture", "En avion", "En train"],
+    "reponse_correcte": "À cheval",
+    "explication": "Les chevaliers se déplaçaient surtout à cheval."
+  },
+  {
+    "id": 366,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel pays est célèbre pour ses pyramides ?",
+    "options": ["La Belgique", "L’Égypte", "Le Canada", "La Norvège"],
+    "reponse_correcte": "L’Égypte",
+    "explication": "Les pyramides célèbres se trouvent en Égypte."
+  },
+  {
+    "id": 367,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle planète est surnommée la planète rouge ?",
+    "options": ["Mars", "Vénus", "Jupiter", "Mercure"],
+    "reponse_correcte": "Mars",
+    "explication": "Mars est appelée la planète rouge."
+  },
+  {
+    "id": 368,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel matériau utilisait-on souvent pour fabriquer des outils à la Préhistoire ?",
+    "options": ["Le plastique", "La pierre", "Le verre", "L’aluminium"],
+    "reponse_correcte": "La pierre",
+    "explication": "Les premiers outils étaient souvent fabriqués en pierre."
+  },
+  {
+    "id": 369,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal produit du lait pour ses petits ?",
+    "options": ["Le crocodile", "Le mammifère", "Le poisson", "Le serpent"],
+    "reponse_correcte": "Le mammifère",
+    "explication": "Les mammifères nourrissent leurs petits avec du lait."
+  },
+  {
+    "id": 370,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il économiser l’eau ?",
+    "options": [
+      "Parce qu’elle est inutile",
+      "Parce qu’elle est précieuse",
+      "Parce qu’elle pollue",
+      "Parce qu’elle est interdite"
+    ],
+    "reponse_correcte": "Parce qu’elle est précieuse",
+    "explication": "L’eau est une ressource importante à préserver."
+  },
+  {
+    "id": 371,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les personnes qui étudient le passé grâce aux objets anciens ?",
+    "options": ["Les archéologues", "Les mécaniciens", "Les jardiniers", "Les pompiers"],
+    "reponse_correcte": "Les archéologues",
+    "explication": "Les archéologues étudient les traces du passé."
+  },
+  {
+    "id": 372,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel est le plus long fleuve du monde parmi ces choix ?",
+    "options": ["Le Nil", "La Meuse", "La Seine", "Le Rhin"],
+    "reponse_correcte": "Le Nil",
+    "explication": "Le Nil est l’un des plus longs fleuves du monde."
+  },
+  {
+    "id": 373,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle source d’énergie utilise le vent ?",
+    "options": ["Le charbon", "L’énergie éolienne", "Le pétrole", "Le gaz"],
+    "reponse_correcte": "L’énergie éolienne",
+    "explication": "Les éoliennes utilisent le vent pour produire de l’électricité."
+  },
+  {
+    "id": 374,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple utilisait des drakkars pour naviguer ?",
+    "options": ["Les Vikings", "Les Romains", "Les Égyptiens", "Les Grecs"],
+    "reponse_correcte": "Les Vikings",
+    "explication": "Les Vikings voyageaient en drakkars."
+  },
+  {
+    "id": 375,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal change de chenille à papillon ?",
+    "options": ["Le moustique", "Le papillon", "Le lapin", "Le poisson"],
+    "reponse_correcte": "Le papillon",
+    "explication": "Le papillon passe par le stade de chenille."
+  },
+  {
+    "id": 376,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel appareil permet d’observer les étoiles ?",
+    "options": ["Un microscope", "Un télescope", "Une boussole", "Une loupe"],
+    "reponse_correcte": "Un télescope",
+    "explication": "Le télescope permet d’observer les astres."
+  },
+  {
+    "id": 377,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel monument servait souvent à protéger les habitants au Moyen Âge ?",
+    "options": ["Le château fort", "Le stade", "Le cinéma", "Le musée"],
+    "reponse_correcte": "Le château fort",
+    "explication": "Les châteaux forts protégeaient les habitants."
+  },
+  {
+    "id": 378,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il respecter les règles à l’école ?",
+    "options": [
+      "Pour vivre ensemble correctement",
+      "Pour faire du bruit",
+      "Pour désobéir",
+      "Pour courir partout"
+    ],
+    "reponse_correcte": "Pour vivre ensemble correctement",
+    "explication": "Les règles permettent une bonne vie en communauté."
+  },
+  {
+    "id": 379,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel est le plus grand désert chaud du monde ?",
+    "options": ["Le Sahara", "Le désert de Gobi", "L’Antarctique", "Le désert d’Atacama"],
+    "reponse_correcte": "Le Sahara",
+    "explication": "Le Sahara est le plus grand désert chaud."
+  },
+  {
+    "id": 380,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel moyen de transport est apparu avant l’avion ?",
+    "options": ["Le train", "La fusée", "L’hélicoptère", "Le drone"],
+    "reponse_correcte": "Le train",
+    "explication": "Le train existait avant l’invention de l’avion."
+  },
+  {
+    "id": 381,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel phénomène provoque la pluie ?",
+    "options": ["L’évaporation et la condensation", "Le sable", "Le vent seul", "Le feu"],
+    "reponse_correcte": "L’évaporation et la condensation",
+    "explication": "La pluie provient du cycle de l’eau."
+  },
+  {
+    "id": 382,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit principalement dans l’eau ?",
+    "options": ["Le dauphin", "Le cheval", "Le lion", "Le renard"],
+    "reponse_correcte": "Le dauphin",
+    "explication": "Le dauphin vit dans l’eau."
+  },
+  {
+    "id": 383,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les premiers hommes qui vivaient à la Préhistoire ?",
+    "options": ["Les astronautes", "Les hommes préhistoriques", "Les chevaliers", "Les pirates"],
+    "reponse_correcte": "Les hommes préhistoriques",
+    "explication": "Les premiers humains vivaient à la Préhistoire."
+  },
+  {
+    "id": 384,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Que faut-il faire si un camarade tombe dans la cour ?",
+    "options": [
+      "Se moquer",
+      "L’aider ou prévenir un adulte",
+      "Partir en courant",
+      "L’ignorer"
+    ],
+    "reponse_correcte": "L’aider ou prévenir un adulte",
+    "explication": "Il faut aider les autres en cas de problème."
+  },
+  {
+    "id": 385,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle étoile éclaire la Terre pendant la journée ?",
+    "options": ["La Lune", "Mars", "Le Soleil", "Vénus"],
+    "reponse_correcte": "Le Soleil",
+    "explication": "Le Soleil éclaire la Terre le jour."
+  },
+  {
+    "id": 386,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel relief est plus haut qu’une colline ?",
+    "options": ["Une vallée", "Une montagne", "Une plaine", "Une rivière"],
+    "reponse_correcte": "Une montagne",
+    "explication": "Une montagne est plus élevée qu’une colline."
+  },
+  {
+    "id": 387,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel objet ancien permettait d’éclairer avant l’électricité ?",
+    "options": ["Une bougie", "Une télévision", "Un téléphone", "Une radio"],
+    "reponse_correcte": "Une bougie",
+    "explication": "On utilisait des bougies pour s’éclairer."
+  },
+  {
+    "id": 388,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quelle partie de la plante absorbe l’eau du sol ?",
+    "options": ["Les feuilles", "Les racines", "Les fleurs", "Le fruit"],
+    "reponse_correcte": "Les racines",
+    "explication": "Les racines absorbent l’eau et les nutriments."
+  },
+  {
+    "id": 389,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel est l’état de l’eau dans les nuages ?",
+    "options": ["Liquide et vapeur", "Solide uniquement", "Métallique", "Invisible"],
+    "reponse_correcte": "Liquide et vapeur",
+    "explication": "Les nuages contiennent de fines gouttes d’eau et de la vapeur."
+  },
+  {
+    "id": 390,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple célèbre construisait des routes très solides dans l’Antiquité ?",
+    "options": ["Les Romains", "Les Vikings", "Les Gaulois", "Les Incas"],
+    "reponse_correcte": "Les Romains",
+    "explication": "Les Romains étaient connus pour leurs routes."
+  },
+  {
+    "id": 391,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi trie-t-on les déchets ?",
+    "options": [
+      "Pour recycler correctement",
+      "Pour salir",
+      "Pour perdre du temps",
+      "Pour jeter plus"
+    ],
+    "reponse_correcte": "Pour recycler correctement",
+    "explication": "Le tri permet de recycler efficacement."
+  },
+  {
+    "id": 392,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quelle est la capitale de la Belgique ?",
+    "options": ["Liège", "Namur", "Bruxelles", "Charleroi"],
+    "reponse_correcte": "Bruxelles",
+    "explication": "Bruxelles est la capitale de la Belgique."
+  },
+  {
+    "id": 393,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel objet produit de l’électricité grâce au soleil ?",
+    "options": ["Une éolienne", "Un panneau solaire", "Un barrage", "Une pile"],
+    "reponse_correcte": "Un panneau solaire",
+    "explication": "Les panneaux solaires utilisent la lumière du soleil."
+  },
+  {
+    "id": 394,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les grandes embarcations utilisées par Christophe Colomb ?",
+    "options": ["Des fusées", "Des caravelles", "Des sous-marins", "Des yachts"],
+    "reponse_correcte": "Des caravelles",
+    "explication": "Christophe Colomb voyageait sur des caravelles."
+  },
+  {
+    "id": 395,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal fabrique une toile ?",
+    "options": ["L’abeille", "L’araignée", "Le ver de terre", "Le poisson"],
+    "reponse_correcte": "L’araignée",
+    "explication": "L’araignée tisse une toile."
+  },
+  {
+    "id": 396,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que faut-il à une plante pour pousser ?",
+    "options": [
+      "De la lumière et de l’eau",
+      "Du plastique",
+      "Du métal",
+      "Du sable uniquement"
+    ],
+    "reponse_correcte": "De la lumière et de l’eau",
+    "explication": "Les plantes ont besoin d’eau et de lumière."
+  },
+  {
+    "id": 397,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel objet utilisait-on pour moudre le grain autrefois ?",
+    "options": ["Un moulin", "Une voiture", "Un ordinateur", "Une télévision"],
+    "reponse_correcte": "Un moulin",
+    "explication": "Les moulins servaient à transformer le grain en farine."
+  },
+  {
+    "id": 398,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il respecter la nature ?",
+    "options": [
+      "Pour protéger les êtres vivants",
+      "Pour détruire les forêts",
+      "Pour gaspiller",
+      "Pour polluer"
+    ],
+    "reponse_correcte": "Pour protéger les êtres vivants",
+    "explication": "La nature doit être protégée pour préserver la vie."
+  },
+  {
+    "id": 399,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel instrument permet de s’orienter grâce au nord ?",
+    "options": ["Une boussole", "Une montre", "Une règle", "Une calculatrice"],
+    "reponse_correcte": "Une boussole",
+    "explication": "La boussole indique le nord."
+  },
+  {
+    "id": 400,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on la période avant l’invention de l’écriture ?",
+    "options": ["Le Moyen Âge", "La Renaissance", "La Préhistoire", "L’Antiquité"],
+    "reponse_correcte": "La Préhistoire",
+    "explication": "La Préhistoire correspond à la période avant l’écriture."
+  },
+  {
+    "id": 401,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple vivait dans des igloos dans les régions très froides ?",
+    "options": ["Les Vikings", "Les Inuits", "Les Romains", "Les Gaulois"],
+    "reponse_correcte": "Les Inuits",
+    "explication": "Les Inuits vivaient dans les régions arctiques."
+  },
+  {
+    "id": 402,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel est le principal gaz présent dans l’air que nous respirons ?",
+    "options": ["L’oxygène", "L’azote", "Le dioxyde de carbone", "L’hydrogène"],
+    "reponse_correcte": "L’azote",
+    "explication": "L’air contient principalement de l’azote."
+  },
+  {
+    "id": 403,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal construit des barrages dans les rivières ?",
+    "options": ["Le castor", "Le renard", "Le lapin", "Le hérisson"],
+    "reponse_correcte": "Le castor",
+    "explication": "Les castors construisent des barrages avec du bois."
+  },
+  {
+    "id": 404,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Comment appelle-t-on une grande étendue d’eau salée entourée de terres ?",
+    "options": ["Une rivière", "Un lac", "Une mer", "Une montagne"],
+    "reponse_correcte": "Une mer",
+    "explication": "Une mer est une grande étendue d’eau salée."
+  },
+  {
+    "id": 405,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel objet permettait autrefois de voyager sur l’eau grâce au vent ?",
+    "options": ["Un voilier", "Un hélicoptère", "Un métro", "Une moto"],
+    "reponse_correcte": "Un voilier",
+    "explication": "Les voiliers avancent grâce au vent."
+  },
+  {
+    "id": 406,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il éteindre les lumières inutiles ?",
+    "options": [
+      "Pour économiser l’énergie",
+      "Pour faire du bruit",
+      "Pour chauffer la maison",
+      "Pour jouer"
+    ],
+    "reponse_correcte": "Pour économiser l’énergie",
+    "explication": "Éteindre les lumières permet d’économiser l’électricité."
+  },
+  {
+    "id": 407,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel organe fait circuler le sang dans le corps ?",
+    "options": ["Le cerveau", "Le cœur", "Les poumons", "Le foie"],
+    "reponse_correcte": "Le cœur",
+    "explication": "Le cœur pompe le sang dans le corps."
+  },
+  {
+    "id": 408,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les soldats romains ?",
+    "options": ["Les pirates", "Les légionnaires", "Les chevaliers", "Les vikings"],
+    "reponse_correcte": "Les légionnaires",
+    "explication": "Les soldats romains étaient appelés légionnaires."
+  },
+  {
+    "id": 409,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal change de couleur pour se camoufler ?",
+    "options": ["Le caméléon", "Le cheval", "Le lapin", "Le mouton"],
+    "reponse_correcte": "Le caméléon",
+    "explication": "Le caméléon peut changer de couleur."
+  },
+  {
+    "id": 410,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel est le plus grand pays du monde par sa superficie ?",
+    "options": ["La Russie", "Le Canada", "La Chine", "Les États-Unis"],
+    "reponse_correcte": "La Russie",
+    "explication": "La Russie est le plus vaste pays du monde."
+  },
+  {
+    "id": 411,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle partie du corps permet d’entendre ?",
+    "options": ["Les yeux", "Les oreilles", "Le nez", "Les doigts"],
+    "reponse_correcte": "Les oreilles",
+    "explication": "Les oreilles servent à entendre."
+  },
+  {
+    "id": 412,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel matériau utilisait-on beaucoup pour fabriquer des armes au Moyen Âge ?",
+    "options": ["Le carton", "Le fer", "Le plastique", "Le papier"],
+    "reponse_correcte": "Le fer",
+    "explication": "Les armes étaient souvent fabriquées en fer."
+  },
+  {
+    "id": 413,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit dans une fourmilière ?",
+    "options": ["La fourmi", "L’abeille", "Le castor", "Le renard"],
+    "reponse_correcte": "La fourmi",
+    "explication": "Les fourmis vivent dans des fourmilières."
+  },
+  {
+    "id": 414,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il attendre son tour dans une file ?",
+    "options": [
+      "Pour respecter les autres",
+      "Pour pousser",
+      "Pour courir",
+      "Pour tricher"
+    ],
+    "reponse_correcte": "Pour respecter les autres",
+    "explication": "Attendre son tour permet de respecter chacun."
+  },
+  {
+    "id": 415,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel phénomène permet à un glaçon de devenir de l’eau ?",
+    "options": ["La fusion", "La combustion", "L’évaporation", "La condensation"],
+    "reponse_correcte": "La fusion",
+    "explication": "La glace fond : c’est la fusion."
+  },
+  {
+    "id": 416,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel grand mur célèbre se trouve en Chine ?",
+    "options": ["Le mur de Berlin", "La Grande Muraille", "Le mur d’Hadrien", "Le mur bleu"],
+    "reponse_correcte": "La Grande Muraille",
+    "explication": "La Grande Muraille se situe en Chine."
+  },
+  {
+    "id": 417,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Comment appelle-t-on une étendue de terre entourée d’eau ?",
+    "options": ["Une île", "Une vallée", "Une plaine", "Une falaise"],
+    "reponse_correcte": "Une île",
+    "explication": "Une île est entourée d’eau."
+  },
+  {
+    "id": 418,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal est connu pour transporter sa maison sur son dos ?",
+    "options": ["Le crabe", "L’escargot", "Le hérisson", "Le castor"],
+    "reponse_correcte": "L’escargot",
+    "explication": "L’escargot porte sa coquille sur son dos."
+  },
+  {
+    "id": 419,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel appareil mesure la température ?",
+    "options": ["Une balance", "Un thermomètre", "Une règle", "Une boussole"],
+    "reponse_correcte": "Un thermomètre",
+    "explication": "Le thermomètre mesure la température."
+  },
+  {
+    "id": 420,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on les personnes qui copiaient les livres à la main au Moyen Âge ?",
+    "options": ["Les moines copistes", "Les imprimeurs", "Les soldats", "Les pilotes"],
+    "reponse_correcte": "Les moines copistes",
+    "explication": "Les moines copistes recopiaient les livres à la main."
+  },
+  {
+    "id": 421,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Que faut-il faire avant de jeter un papier au sol ?",
+    "options": [
+      "Chercher une poubelle",
+      "Le laisser tomber",
+      "Le cacher",
+      "Le brûler"
+    ],
+    "reponse_correcte": "Chercher une poubelle",
+    "explication": "Il faut jeter les déchets dans une poubelle."
+  },
+  {
+    "id": 422,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel arbre garde souvent ses aiguilles en hiver ?",
+    "options": ["Le sapin", "Le pommier", "Le chêne", "Le bouleau"],
+    "reponse_correcte": "Le sapin",
+    "explication": "Le sapin garde généralement ses aiguilles toute l’année."
+  },
+  {
+    "id": 423,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel est l’astre visible la nuit qui tourne autour de la Terre ?",
+    "options": ["Le Soleil", "Mars", "La Lune", "Vénus"],
+    "reponse_correcte": "La Lune",
+    "explication": "La Lune tourne autour de la Terre."
+  },
+  {
+    "id": 424,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel moyen d’impression a permis de fabriquer des livres plus rapidement ?",
+    "options": ["La télévision", "L’imprimerie", "Le téléphone", "Le cinéma"],
+    "reponse_correcte": "L’imprimerie",
+    "explication": "L’imprimerie a révolutionné la fabrication des livres."
+  },
+  {
+    "id": 425,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel instrument sert à représenter la Terre en miniature ?",
+    "options": ["Un globe", "Une montre", "Une règle", "Une lampe"],
+    "reponse_correcte": "Un globe",
+    "explication": "Le globe représente la Terre."
+  },
+  {
+    "id": 426,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal produit du miel ?",
+    "options": ["La guêpe", "L’abeille", "Le moustique", "La fourmi"],
+    "reponse_correcte": "L’abeille",
+    "explication": "Les abeilles produisent le miel."
+  },
+  {
+    "id": 427,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Que deviennent les aliments dans le corps après digestion ?",
+    "options": [
+      "De l’énergie",
+      "Du métal",
+      "Du plastique",
+      "Du bois"
+    ],
+    "reponse_correcte": "De l’énergie",
+    "explication": "Les aliments fournissent de l’énergie au corps."
+  },
+  {
+    "id": 428,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple célèbre a construit le Colisée ?",
+    "options": ["Les Grecs", "Les Romains", "Les Vikings", "Les Égyptiens"],
+    "reponse_correcte": "Les Romains",
+    "explication": "Le Colisée a été construit par les Romains."
+  },
+  {
+    "id": 429,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il partager les jeux avec les autres ?",
+    "options": [
+      "Pour vivre ensemble",
+      "Pour se battre",
+      "Pour tricher",
+      "Pour crier"
+    ],
+    "reponse_correcte": "Pour vivre ensemble",
+    "explication": "Partager favorise le respect et la coopération."
+  },
+  {
+    "id": 430,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal est capable de voler parmi ces choix ?",
+    "options": ["Le moineau", "Le cheval", "Le lapin", "Le crocodile"],
+    "reponse_correcte": "Le moineau",
+    "explication": "Le moineau est un oiseau capable de voler."
+  },
+  {
+    "id": 431,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle partie de la plante attire souvent les insectes ?",
+    "options": ["La racine", "La fleur", "La tige", "L’écorce"],
+    "reponse_correcte": "La fleur",
+    "explication": "Les fleurs attirent les insectes pollinisateurs."
+  },
+  {
+    "id": 432,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel animal tirait souvent les charrues dans les champs autrefois ?",
+    "options": ["Le cheval", "Le lion", "Le dauphin", "Le kangourou"],
+    "reponse_correcte": "Le cheval",
+    "explication": "Les chevaux aidaient aux travaux agricoles."
+  },
+  {
+    "id": 433,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Comment appelle-t-on une grande étendue de sable dans une région sèche ?",
+    "options": ["Une forêt", "Un désert", "Une vallée", "Une prairie"],
+    "reponse_correcte": "Un désert",
+    "explication": "Un désert est une région très sèche."
+  },
+  {
+    "id": 434,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel sens permet de reconnaître une odeur ?",
+    "options": ["Le toucher", "L’ouïe", "L’odorat", "La vue"],
+    "reponse_correcte": "L’odorat",
+    "explication": "L’odorat permet de sentir les odeurs."
+  },
+  {
+    "id": 435,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple était célèbre pour ses pyramides en Amérique centrale ?",
+    "options": ["Les Mayas", "Les Romains", "Les Vikings", "Les Gaulois"],
+    "reponse_correcte": "Les Mayas",
+    "explication": "Les Mayas ont construit des pyramides en Amérique centrale."
+  },
+  {
+    "id": 436,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit principalement dans les océans ?",
+    "options": ["Le requin", "Le cheval", "Le renard", "Le mouton"],
+    "reponse_correcte": "Le requin",
+    "explication": "Le requin vit dans les océans."
+  },
+  {
+    "id": 437,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il respecter les différences entre les personnes ?",
+    "options": [
+      "Pour bien vivre ensemble",
+      "Pour se moquer",
+      "Pour exclure",
+      "Pour crier"
+    ],
+    "reponse_correcte": "Pour bien vivre ensemble",
+    "explication": "Le respect des différences est important pour la vie en société."
+  },
+  {
+    "id": 438,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel appareil permet de voir de très petits objets ?",
+    "options": ["Un microscope", "Un télescope", "Une boussole", "Une lampe"],
+    "reponse_correcte": "Un microscope",
+    "explication": "Le microscope permet d’observer de très petits objets."
+  },
+  {
+    "id": 439,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Comment appelle-t-on l’époque des dinosaures ?",
+    "options": ["Le Jurassique", "Le Moyen Âge", "La Renaissance", "L’Antiquité"],
+    "reponse_correcte": "Le Jurassique",
+    "explication": "Les dinosaures ont vécu notamment durant le Jurassique."
+  },
+  {
+    "id": 440,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Quel est le nom de la rivière qui traverse Paris ?",
+    "options": ["Le Rhin", "La Seine", "La Meuse", "Le Nil"],
+    "reponse_correcte": "La Seine",
+    "explication": "La Seine traverse Paris."
+  },
+  {
+    "id": 441,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal est connu pour sa lenteur ?",
+    "options": ["Le guépard", "La tortue", "Le cheval", "Le dauphin"],
+    "reponse_correcte": "La tortue",
+    "explication": "La tortue est réputée pour avancer lentement."
+  },
+  {
+    "id": 442,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quelle source d’énergie utilise l’eau pour produire de l’électricité ?",
+    "options": ["L’énergie hydraulique", "Le charbon", "Le pétrole", "Le gaz"],
+    "reponse_correcte": "L’énergie hydraulique",
+    "explication": "L’énergie hydraulique utilise la force de l’eau."
+  },
+  {
+    "id": 443,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel monument célèbre de Paris a été construit en métal ?",
+    "options": ["La tour Eiffel", "Le Colisée", "Le Parthénon", "Big Ben"],
+    "reponse_correcte": "La tour Eiffel",
+    "explication": "La tour Eiffel est une structure métallique."
+  },
+  {
+    "id": 444,
+    "matiere": "Éveil",
+    "sous_categorie": "Citoyenneté",
+    "enonce": "Pourquoi faut-il écouter quand quelqu’un parle ?",
+    "options": [
+      "Par respect",
+      "Pour faire du bruit",
+      "Pour ignorer",
+      "Pour interrompre"
+    ],
+    "reponse_correcte": "Par respect",
+    "explication": "Écouter les autres est une marque de respect."
+  },
+  {
+    "id": 445,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal vit dans une ruche ?",
+    "options": ["Le papillon", "L’abeille", "Le castor", "Le lapin"],
+    "reponse_correcte": "L’abeille",
+    "explication": "Les abeilles vivent dans des ruches."
+  },
+  {
+    "id": 446,
+    "matiere": "Éveil",
+    "sous_categorie": "Sciences",
+    "enonce": "Quel est l’état de l’eau lorsqu’elle se transforme en vapeur ?",
+    "options": ["Liquide", "Solide", "Gazeux", "Métallique"],
+    "reponse_correcte": "Gazeux",
+    "explication": "La vapeur d’eau est un gaz."
+  },
+  {
+    "id": 447,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel peuple antique vivait à Athènes et Sparte ?",
+    "options": ["Les Grecs", "Les Romains", "Les Vikings", "Les Celtes"],
+    "reponse_correcte": "Les Grecs",
+    "explication": "Athènes et Sparte étaient des cités grecques."
+  },
+  {
+    "id": 448,
+    "matiere": "Éveil",
+    "sous_categorie": "Géographie",
+    "enonce": "Comment appelle-t-on une grande étendue d’arbres ?",
+    "options": ["Une forêt", "Un désert", "Une rivière", "Une plage"],
+    "reponse_correcte": "Une forêt",
+    "explication": "Une forêt est composée de nombreux arbres."
+  },
+  {
+    "id": 449,
+    "matiere": "Éveil",
+    "sous_categorie": "Nature",
+    "enonce": "Quel animal est le plus grand mammifère marin ?",
+    "options": ["Le dauphin", "La baleine bleue", "Le requin", "Le phoque"],
+    "reponse_correcte": "La baleine bleue",
+    "explication": "La baleine bleue est le plus grand mammifère marin."
+  },
+  {
+    "id": 450,
+    "matiere": "Éveil",
+    "sous_categorie": "Histoire",
+    "enonce": "Quel outil les hommes préhistoriques utilisaient-ils souvent pour chasser ?",
+    "options": ["La lance", "Le pistolet", "Le laser", "Le tracteur"],
+    "reponse_correcte": "La lance",
+    "explication": "Les hommes préhistoriques utilisaient des lances pour chasser."
+  }
+]
